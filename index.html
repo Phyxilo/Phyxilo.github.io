@@ -4,11 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Emin Yuksel — Physicist &amp; AI Engineer</title>
-<meta name="description" content="Emin Yuksel — particle physicist on the DsTau (NA65) experiment at CERN, PhD candidate at METU, and AI / software engineer building LLM systems and data pipelines.">
+<meta name="description" content="Emin Yuksel — experimental particle physicist and PhD candidate at Middle East Technical University, member of the DsTau (NA65) collaboration at CERN, working at the interface of particle physics and machine learning.">
 <meta property="og:title" content="Emin Yuksel — Physicist &amp; AI Engineer">
-<meta property="og:description" content="Part I: particle physics at CERN and detector R&amp;D. Part II: LLM systems, data pipelines and software.">
+<meta property="og:description" content="Experimental particle physics at CERN (DsTau/NA65), detector R&amp;D and Monte Carlo methods, together with machine learning, LLM systems and data engineering.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://phyxilo.github.io/">
+<meta property="og:site_name" content="Emin Yuksel">
+<meta property="og:image" content="https://phyxilo.github.io/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emin Yuksel — particle physicist and AI engineer. Particle tracks from a collision on one side, a photo and a terminal prompt on the other.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Phyxilo">
+<meta name="twitter:title" content="Emin Yuksel — Physicist &amp; AI Engineer">
+<meta name="twitter:description" content="Experimental particle physics at CERN (DsTau/NA65), detector R&amp;D and Monte Carlo methods, together with machine learning and LLM systems.">
+<meta name="twitter:image" content="https://phyxilo.github.io/assets/og-card.jpg">
+<link rel="canonical" href="https://phyxilo.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' fill='%23F4F2EC' stroke='%2316181D' stroke-width='2'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' text-anchor='middle' fill='%2316181D'%3EEY%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +58,7 @@ h1,h2,h3{margin:0}
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .brand:hover{color:var(--ink)}
-.monogram{width:36px;height:36px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:13px;font-weight:500}
+.avatar{width:38px;height:38px;border:1.5px solid var(--ink);padding:2px;background:var(--card);object-fit:cover;display:block;transition:border-color .25s,background .25s}
 .brand-name{font-weight:600}
 .nav-links{display:flex;align-items:center;gap:26px;font-size:15px}
 .nav-links a{color:var(--ink);text-decoration:none}
@@ -60,7 +71,7 @@ h1,h2,h3{margin:0}
 .site-header.is-term{background:rgba(15,17,21,.94);border-bottom-color:var(--t-line);backdrop-filter:blur(6px)}
 .site-header.is-term .brand, .site-header.is-term .nav-links a{color:var(--t-text);font-family:var(--t-mono)}
 .site-header.is-term .nav-links .nav-eng{color:var(--t-green)}
-.site-header.is-term .monogram{border-color:var(--t-green);color:var(--t-green);font-family:var(--t-mono)}
+.site-header.is-term .avatar{border-color:var(--t-green);background:var(--t-bg)}
 .site-header.is-term .brand-name{font-family:var(--t-mono);font-weight:500;font-size:15px}
 .site-header.is-term .nav-sep{background:var(--t-line)}
 .site-header.is-term .nav-part{color:var(--t-dim)}
@@ -156,7 +167,9 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .pub:first-child{padding-top:0}
 .pub:last-child{padding-bottom:0;border-bottom:0}
 .pub .year{font-family:var(--mono);font-size:14px;color:var(--muted)}
-.pub .title{font-family:var(--serif);font-size:22px;line-height:1.3}
+.pub .title{display:block;font-family:var(--serif);font-size:22px;line-height:1.3;color:var(--ink);text-decoration:none}
+a.title:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.pub-arrow{font-family:var(--sans);font-size:16px;color:var(--accent)}
 .pub .venue{font-size:15px;color:var(--muted);margin-top:4px}
 
 .talks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
@@ -186,7 +199,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .t-amber{color:var(--t-amber)}
 .t-blue{color:var(--t-blue)}
 
-.eng-intro{padding-top:96px;padding-bottom:40px}
+.eng-intro{padding-top:40px;padding-bottom:40px}
 .term{background:var(--t-surface);border:1px solid var(--t-line);border-radius:8px;overflow:hidden}
 .term-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--t-line);background:var(--t-bg-2)}
 .term-bar i{width:11px;height:11px;border-radius:50%;background:#3A4049;display:block}
@@ -255,7 +268,255 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .socials a:hover{border-color:var(--t-green);color:var(--t-text)}
 .footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:24px;border-top:1px solid var(--t-line);font-size:13px;color:var(--t-faint)}
 
+/* Transition: pinned band, animation progress follows scroll (reversible) */
+.shift{position:relative;height:460px;background:linear-gradient(to bottom,var(--paper) 0%,var(--paper) 30%,#CFCBC2 42%,#6A6D72 52%,#23262C 62%,var(--t-bg) 72%);overflow:hidden}
+.scrolly .shift-wrap{height:250vh;background:linear-gradient(to bottom,var(--paper) 50%,var(--t-bg) 50%)}
+.scrolly .shift{position:sticky;top:0;height:100vh;height:100svh}
+.beamline{display:none}
+.scrolly .beamline{display:block;position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.collider{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ev-top,.ev-bot{position:absolute;font-size:12px;letter-spacing:.04em;pointer-events:none;z-index:1;padding:2px 6px}
+.ev-top{top:96px;background:var(--paper);left:max(20px,calc((100% - 1200px)/2 + 48px));font-family:var(--mono);color:var(--muted)}
+.ev-bot{bottom:24px;background:var(--t-bg);right:max(20px,calc((100% - 1200px)/2 + 48px));font-family:var(--t-mono);color:var(--t-faint)}
+.ok{color:var(--t-green)}
+.root-p{color:var(--t-blue)}
+@media (prefers-reduced-motion:no-preference){
+  .js #boot .ln{visibility:hidden}
+  .js #boot .ln.on{visibility:visible}
+}
+
+/* About portrait */
+.about-side{display:flex;flex-direction:column;gap:24px}
+.portrait-fig{gap:8px;max-width:240px}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--ink);padding:6px;background:var(--card)}
+
+/* Star-mine slider */
+.star-viewer{display:flex;flex-direction:column;gap:12px}
+.star-frames{position:relative;width:min(100%,420px);margin:0 auto;aspect-ratio:503/478}
+.star-frames img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.star-frames img.is-top{opacity:1}
+.star-ctrl{display:flex;flex-direction:column;gap:6px;width:min(100%,420px);margin:0 auto}
+.star-label{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+.star-label output{color:var(--ink);font-weight:500}
+#star-range{width:100%;accent-color:var(--accent);min-height:28px;cursor:pointer}
+.star-ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted)}
+
+/* Live GitHub repos */
+.gh{display:flex;flex-direction:column;gap:18px}
+.gh-note{font-size:14px}
+.gh-list{list-style:none;margin:0;padding:0;border-top:1px dashed var(--t-line)}
+.gh-list li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px dashed var(--t-line);align-items:baseline}
+.gh-list li.gh-status{display:block}
+.gh-date{color:var(--t-amber);font-size:13px}
+.gh-name{font-weight:700}
+.gh-desc{display:block;color:var(--t-dim);font-size:14px;margin-top:2px}
+.gh-meta{color:var(--t-faint);font-size:13px;white-space:nowrap}
+.gh-more{align-self:flex-start;min-height:44px;display:flex;align-items:center}
+.visits{color:var(--t-dim)}
+
+/* Feature without a figure */
+.feature-nofig{grid-template-columns:minmax(0,1fr)}
+.feature-nofig .feature-body{max-width:820px}
+
+/* Gamma figure: tabs + 3D viewer */
+.viz{display:flex;flex-direction:column}
+.viz-tabs{display:flex;gap:0;border:1px solid var(--rule);border-bottom:0;background:var(--card);align-self:flex-start}
+.viz-tabs button{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:none;border:0;border-right:1px solid var(--rule);padding:0 14px;min-height:40px;cursor:pointer}
+.viz-tabs button:last-child{border-right:0}
+.viz-tabs button[aria-selected="true"]{color:var(--ink);background:#fff;box-shadow:inset 0 -2px 0 var(--accent)}
+.viz-tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.det3d{position:relative}
+#det3d{display:block;width:100%;aspect-ratio:4/3.2;touch-action:pan-y;cursor:grab;background:radial-gradient(ellipse at 50% 35%,#FFFFFF 0%,#F2F0EA 100%)}
+#det3d.dragging{cursor:grabbing}
+#det3d-labels{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.det3d-ctrl{position:absolute;left:12px;bottom:10px;pointer-events:none;display:flex;gap:8px}
+.det3d-ctrl button{pointer-events:auto;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;background:var(--card);color:var(--ink);border:1px solid var(--ink);padding:0 14px;min-height:36px;cursor:pointer}
+.det3d-ctrl button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.det3d-ctrl button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.det3d-hint{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:11px;color:var(--muted);transition:opacity .2s}
+.det3d.is-exploded .det3d-hint{opacity:0}
+
+/* Star-mine viewer (collimator opening) */
+.star-title{font-family:var(--mono);font-size:11px;letter-spacing:.03em;color:var(--muted);text-align:center;margin:0}
+.star-stats{margin:0;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px;width:min(100%,420px);margin:0 auto;border-top:1px solid var(--rule);padding-top:10px}
+.star-stats dt{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--muted)}
+.star-stats dd{margin:2px 0 0;font-family:var(--serif);font-size:19px;line-height:1.2;font-variant-numeric:tabular-nums}
+/* Geant4 gallery */
+.g4{display:flex;flex-direction:column;gap:10px}
+.g4 > img{display:block;width:100%;height:auto;background:#000}
+.g4-thumbs{display:flex;gap:8px}
+.g4-thumbs button{flex:1;display:flex;flex-direction:column;gap:4px;padding:4px;background:var(--card);border:1px solid var(--rule);cursor:pointer;min-height:44px}
+.g4-thumbs button img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#000}
+.g4-thumbs button span{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.g4-thumbs button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 -2px 0 var(--accent)}
+.g4-thumbs button[aria-pressed="true"] span{color:var(--ink)}
+.g4-thumbs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Fig. 1 — kink topology (animated, interactive) */
+.kink-plate{position:relative;padding:6px 4px 2px}
+#panel-mult img{display:block;width:100%;height:auto}
+.kink{display:block;width:100%;height:auto;overflow:visible;color:#16181D}
+.kink .trk{stroke-linecap:round;fill:none}
+.kink .proton{stroke:#16181D;stroke-width:2}
+.kink .fan{stroke:#8A8C90;stroke-width:1.1}
+.kink .ds{stroke:#2F55D4;stroke-width:4}
+.kink .ds-ext{stroke:#2F55D4;stroke-width:3;stroke-dasharray:9 6;stroke-linecap:butt}
+.kink .tau{stroke:#5B8FE0;stroke-width:3.4}
+.kink .nu{stroke:#8A8C90;stroke-width:1.2;stroke-dasharray:6 5;stroke-linecap:butt}
+.kink .x{stroke:#8A8C90;stroke-width:3.4}
+.kink .d{stroke:#3C6B2A;stroke-width:4}
+.kink .hit{stroke:transparent;stroke-width:16;pointer-events:stroke}
+.kink .lbl{font-family:var(--serif);font-size:30px;font-style:italic;fill:#16181D;transition:opacity .3s}
+.kink .lbl-sm{font-family:var(--mono);font-size:19px;font-style:normal}
+.kink .kink-arc{fill:none;stroke:#D6453A;stroke-width:2.6}
+.kink .kink-lead{stroke:#5A5E66;stroke-width:1.2;color:#5A5E66}
+.kink .scale{stroke:#16181D;stroke-width:1.4}
+.kink .vtx{fill:#16181D}
+.kink .part{cursor:pointer;outline:none;transition:opacity .25s}
+.kink.has-focus .part{opacity:.22}
+.kink.has-focus .part.is-on{opacity:1}
+.kink .part:focus-visible .lbl{text-decoration:underline}
+.kink .part.is-on .trk{filter:drop-shadow(0 0 3px rgba(30,78,156,.35))}
+.kink-info{border-top:1px solid var(--rule);margin-top:10px;padding-top:10px;min-height:74px}
+.kink-title{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.kink-text{font-size:14px;line-height:1.5;color:var(--ink-2);margin:0}
+.kink-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}
+.kink-head .kink-title{margin:0}
+.kink-replay{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;background:var(--card);color:var(--muted);border:1px solid var(--rule);padding:0 10px;min-height:32px;cursor:pointer}
+.kink-replay:hover{color:var(--ink);border-color:var(--ink)}
+.kink-replay:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.js-kink .kink .lbl, .js-kink .kink .kink-arc, .js-kink .kink .kink-lead, .js-kink .kink .scale, .js-kink .kink .vtx{opacity:0}
+.kink .show{opacity:1 !important}
+
+/* Hero intro: staggered reveal on first paint */
+@media (prefers-reduced-motion:no-preference){
+  .intro .intro-in{opacity:0;transform:translateY(14px);animation:introIn .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i,0)*140ms + 80ms)}
+  .intro .beamline{opacity:0;animation:introFade .8s ease forwards;animation-delay:1.6s}
+}
+@keyframes introIn{to{opacity:1;transform:none}}
+@keyframes introFade{to{opacity:1}}
+
+/* Fig. 1 — data in, model out */
+.fit{position:relative;width:100%;max-width:470px;margin:0 auto;aspect-ratio:460/400;background:var(--card);border:1px solid var(--rule);cursor:pointer}
+#fit-cv{display:block;width:100%;height:100%}
+
+
+
+/* Part II — interactive terminal */
+.term-io{padding:0 24px 20px;font-size:15px}
+.term-out .ln{display:block;white-space:pre-wrap;word-break:break-word}
+.term-out a{color:var(--t-green)}
+.term-line{display:flex;align-items:baseline;gap:0;margin:0}
+.term-line .prompt{white-space:nowrap}
+#term-in{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--t-text);font:inherit;caret-color:var(--t-green);padding:0 0 0 .6em}
+#term-in::placeholder{color:var(--t-faint)}
+.term-line:focus-within{box-shadow:inset 0 -1px 0 var(--t-line)}
+.js-boot .term-io{visibility:hidden}
+.js-boot.boot-done .term-io{visibility:visible}
+.repo.flash{border-color:var(--t-green);box-shadow:0 0 0 1px var(--t-green)}
+
+/* Part II — live project demos */
+.demo{position:relative;height:150px;margin:-22px -22px 6px;border-bottom:1px solid var(--t-line);background:#0B0D10;border-radius:6px 6px 0 0;overflow:hidden;font-size:12px;line-height:1.55}
+.demo canvas{display:block;width:100%;height:100%}
+.demo::after{content:"demo · illustrative";position:absolute;right:8px;bottom:6px;font-size:10px;color:var(--t-faint);letter-spacing:.04em;pointer-events:none}
+.demo .dl{position:absolute;inset:10px 12px 20px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:3px}
+.demo .dl > div{white-space:normal;overflow-wrap:anywhere;flex:none}
+.demo[data-demo="data"] .dl > div{white-space:nowrap;overflow:hidden;text-overflow:clip}
+.demo .u{color:var(--t-text)} .demo .u::before{content:"you  ";color:var(--t-blue)}
+.demo .tl{color:var(--t-amber)} .demo .b{color:var(--t-green)} .demo .b::before{content:"bot  ";color:var(--t-green)}
+.demo .dim{color:var(--t-dim)} .demo .pr{color:var(--t-text)} .demo .ok{color:var(--t-green)}
+.demo[data-demo="physics"]{cursor:crosshair}
+.demo[data-demo="data"] .dl{top:28px}
+@media (max-width:420px){.demo{font-size:11px}}
+.term-body{padding-bottom:6px}
+.demo[data-demo="physics"]::after{content:"click to drop · demo"}
+
+
+.demo[data-demo="tutor"] .dl > div:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo .bar{display:inline-block;height:6px;border-radius:3px;background:var(--t-line);vertical-align:middle;position:relative;overflow:hidden}
+.demo .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--t-green);border-radius:3px;transition:width .5s ease}
+
+/* Part III — ventures: dark like Part II, amber instead of green, pitch layout */
+.ventures{background:#0B0D10;color:var(--t-text);border-top:1px solid var(--t-line);position:relative;overflow:hidden;
+  background-image:linear-gradient(rgba(230,180,85,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(230,180,85,.05) 1px,transparent 1px);background-size:44px 44px}
+.ventures .wrap{padding-top:104px;padding-bottom:104px;display:flex;flex-direction:column;gap:56px}
+.v-head{max-width:760px;display:flex;flex-direction:column;gap:14px}
+.v-no{font-family:var(--t-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--t-amber)}
+.v-head h2{font-family:var(--sans);font-weight:600;font-size:clamp(40px,5.4vw,68px);line-height:1.02;letter-spacing:-.02em;color:#F2F4F6}
+.v-head p{font-size:18px;color:var(--t-dim);font-family:var(--sans);max-width:640px}
+.v-head strong{color:var(--t-amber);font-weight:600}
+.venture{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;background:rgba(20,23,28,.85);border:1px solid var(--t-line);border-radius:10px;padding:40px}
+.venture-flip .v-demo{order:-1}
+.v-body{display:flex;flex-direction:column;gap:18px;font-family:var(--sans)}
+.v-kicker{font-family:var(--t-mono);font-size:12px;letter-spacing:.04em;color:var(--t-amber);display:flex;align-items:center;gap:8px}
+.v-dot{width:8px;height:8px;border-radius:50%;background:var(--t-amber);box-shadow:0 0 0 4px rgba(230,180,85,.15)}
+.venture h3{font-family:var(--sans);font-weight:600;font-size:clamp(26px,2.8vw,34px);line-height:1.15;color:#F2F4F6}
+.v-lede{font-size:17px;color:var(--t-text)}
+.v-pitch{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.v-pitch dt{font-family:var(--t-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--t-amber);margin-bottom:6px}
+.v-pitch dd{margin:0;font-size:15px;line-height:1.55;color:var(--t-dim)}
+.v-steps{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:st;border-top:1px solid var(--t-line)}
+.v-steps li{counter-increment:st;padding:12px 10px 0 0;display:flex;flex-direction:column;gap:2px;position:relative}
+.v-steps li::before{content:counter(st,decimal-leading-zero);font-family:var(--t-mono);font-size:11px;color:var(--t-faint)}
+.v-steps li:not(:last-child)::after{content:"→";position:absolute;right:8px;top:24px;color:var(--t-amber);font-family:var(--t-mono)}
+.v-steps b{font-family:var(--t-mono);font-size:14px;color:#F2F4F6;font-weight:500}
+.v-steps span{font-size:12.5px;color:var(--t-dim);line-height:1.35;padding-right:14px}
+.v-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:6px}
+.v-btn{font-family:var(--t-mono);font-size:14px;font-weight:500;color:#0B0D10;background:var(--t-amber);text-decoration:none;padding:0 20px;min-height:46px;display:inline-flex;align-items:center;border-radius:4px}
+.v-btn:hover{background:#F0C573;color:#0B0D10}
+.v-btn:focus-visible,.v-link:focus-visible{outline:2px solid var(--t-amber);outline-offset:3px}
+.v-link{font-family:var(--t-mono);font-size:13px;color:var(--t-dim);text-decoration:none}
+.v-link:hover{color:var(--t-amber)}
+.v-demo .demo{height:280px;margin:0;border:1px solid var(--t-line);border-radius:8px;font-size:13px}
+.v-demo .demo .dl{justify-content:center;inset:18px 22px 28px;gap:6px}
+.ventures .demo{font-family:var(--t-mono)}
+.nav-links .nav-ven{font-family:var(--t-mono);font-size:13px;color:#8A5A00}
+.nav-links .nav-ven:hover{color:#6B4500}
+.nav-short{display:none}
+.site-header.is-term .nav-links .nav-ven{color:var(--t-amber)}
+@media (max-width:1000px){ .venture{grid-template-columns:1fr;gap:28px;padding:28px} .venture-flip .v-demo{order:0} .ventures .wrap{padding-top:72px;padding-bottom:72px} }
+@media (max-width:640px){ .v-pitch{grid-template-columns:1fr} .v-steps{grid-template-columns:1fr 1fr;row-gap:14px} .v-steps li:nth-child(2)::after{content:none} .venture{padding:22px} .v-demo .demo{height:220px;font-size:12px} }
+
+/* Hero CV links with a hover / focus preview of page 1 */
+.cv-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.cv-links .btn-link{padding-left:0;padding-right:0}
+.cv-sep{color:var(--muted)}
+.cv-item{position:relative;display:inline-flex}
+.cv-pop{position:absolute;left:0;bottom:calc(100% + 10px);width:230px;background:#fff;border:1px solid var(--ink);box-shadow:0 18px 40px rgba(22,24,29,.22);padding:6px 6px 0;z-index:20;
+  opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility 0s linear .18s;pointer-events:none}
+.cv-pop img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.cv-cap{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--muted);padding:6px 2px 7px}
+.cv-item:hover .cv-pop,.cv-a:focus-visible + .cv-pop{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.cv-item.no-preview .cv-pop{display:none}
+.cv-sep + .cv-item .cv-pop{left:auto;right:0}   /* second preview opens leftwards so it never pushes past the screen edge */
+.cv-item.cv-loading .cv-pop::before{content:"loading preview…";display:flex;align-items:center;justify-content:center;height:300px;font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--rule);background:var(--card)}
+@media (hover:none){ .cv-pop{display:none} }
+@media (prefers-reduced-motion:reduce){ .cv-pop{transition:none;transform:none} }
+
+/* Contact: emails and phone */
+.reach{margin:0;display:flex;flex-direction:column;gap:10px}
+.reach > div{display:grid;grid-template-columns:70px minmax(0,1fr);align-items:baseline;gap:12px}
+.reach dt{font-family:var(--t-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--t-faint)}
+.reach dd{margin:0;min-width:0}
+.reach .email{overflow-wrap:anywhere}
+
 /* Responsive */
+@media (max-width:380px){
+  .nav-links{gap:10px}
+  .nav-links a, .nav-links .nav-ven, .nav-links .nav-eng{font-size:12px}
+  .nav-links .nav-part{letter-spacing:.02em}
+  .nav-links .nav-cta{padding:0 9px}
+  .nav{gap:10px}
+}
+@media (max-width:330px){ .brand{display:none} .nav{justify-content:flex-end} }
+@media (max-width:340px){
+  .nav-links{gap:8px}
+  .avatar{width:32px;height:32px}
+  .nav-links{gap:6px}
+  .nav-links .nav-cta{padding:0 7px}
+  .nav{gap:6px}
+  .nav-links a, .nav-links .nav-ven, .nav-links .nav-eng{font-size:11px}
+}
 @media (max-width:1100px){
   .nav-links .nav-hide{display:none}
 }
@@ -281,6 +542,9 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
   .nav-links{gap:14px;font-size:14px}
   .nav-links a{white-space:nowrap}
   .nav-no{display:none}
+  .nav-long{display:none}
+  .nav-short{display:inline}
+  .nav-links .nav-ven{font-size:13px}
   .nav-links .nav-cta{padding:0 12px}
   .nav-links .nav-eng{font-size:13px}
   .brand-name{display:none}
@@ -296,19 +560,28 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
   .feature-body h3{font-size:25px}
   .pub{grid-template-columns:1fr;gap:4px}
   .part-eng{font-size:14px}
-  .eng-intro{padding-top:64px;padding-bottom:24px}
+  .eng-intro{padding-top:24px;padding-bottom:24px}
+  .shift{height:340px}
+  .ev-top{top:80px}
   .term-body{padding:18px;font-size:13px}
+  .term-io{padding:0 18px 16px;font-size:13px}
+  .term-line .prompt{max-width:48%;overflow:hidden;text-overflow:ellipsis}
   .certs li{grid-template-columns:1fr;gap:2px}
+  .gh-list li{grid-template-columns:1fr;gap:2px}
+  .portrait-fig{max-width:200px}
   .contact .inner{padding-top:64px;padding-bottom:40px}
 }
 </style>
+<script>
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('scrolly','intro');}
+</script>
 </head>
 <body>
 
 <header class="site-header" id="site-header">
   <nav class="wrap nav" aria-label="Main">
     <a class="brand" href="#top">
-      <span class="monogram" aria-hidden="true">EY</span>
+      <img class="avatar" src="assets/avatar.jpg" width="96" height="96" alt="">
       <span class="brand-name">Emin Yuksel</span>
     </a>
     <div class="nav-links">
@@ -316,7 +589,8 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
       <a class="nav-hide" href="#research">Research</a>
       <a class="nav-hide" href="#publications">Publications</a>
       <span class="nav-sep" aria-hidden="true"></span>
-      <a class="nav-part nav-eng" href="#engineering"><span class="nav-no">II · </span>~/engineering</a>
+      <a class="nav-part nav-eng" href="#engineering"><span class="nav-no">II · </span><span class="nav-long">~/engineering</span><span class="nav-short">~/eng</span></a>
+      <a class="nav-ven" href="#ventures"><span class="nav-no">III · </span>Ventures</a>
       <a class="nav-cta" href="#contact">Contact</a>
     </div>
   </nav>
@@ -326,56 +600,54 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 <section id="top" class="wrap hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="kicker">Particle physicist · AI engineer · Ankara &amp; CERN</div>
-      <h1>I reconstruct proton collisions at CERN — and build the software that makes it possible.</h1>
-      <p class="lede">PhD candidate in Physics at Middle East Technical University and researcher on the DsTau (NA65) experiment at the CERN-SPS since 2022. Alongside research I build LLM systems, data pipelines and AI tools for industry.</p>
-      <div>
-        <a class="btn-link" href="cv.pdf" style="padding-left:0">Download CV (PDF)</a>
+      <div class="kicker intro-in" style="--i:0">Experimental particle physics · Machine learning · METU &amp; CERN</div>
+      <h1 class="intro-in" style="--i:1">Experimental particle physicist working at the interface of physics and machine learning.</h1>
+      <p class="lede intro-in" style="--i:2">PhD candidate in Physics at Middle East Technical University and member of the DsTau (NA65) collaboration at the CERN-SPS since 2022. My research combines nuclear-emulsion data analysis, event reconstruction and Monte Carlo simulation with modern machine-learning methods; in parallel, I design machine-learning systems and data pipelines for industry.</p>
+      <div class="intro-in" style="--i:3">
+        <div class="cv-links">
+          <span class="cv-item">
+            <a class="btn-link cv-a" href="cv.pdf" download aria-describedby="cv-full-tip">Download CV (PDF)</a>
+            <span class="cv-pop" id="cv-full-tip" role="tooltip">
+              <img src="assets/cv-preview.jpg" width="520" height="734" alt="" decoding="async">
+              <span class="cv-cap">Full CV · 5 pages</span>
+            </span>
+          </span>
+          <span class="cv-sep" aria-hidden="true">·</span>
+          <span class="cv-item">
+            <a class="btn-link cv-a" href="cv-short.pdf" download aria-describedby="cv-short-tip">Short CV (PDF)</a>
+            <span class="cv-pop" id="cv-short-tip" role="tooltip">
+              <img src="assets/cv-short-preview.jpg" width="520" height="734" alt="" decoding="async">
+              <span class="cv-cap">Short CV · 1 page</span>
+            </span>
+          </span>
+        </div>
       </div>
     </div>
-    <figure>
-      <div class="plate">
-        <svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of particle tracks emerging from an interaction vertex">
-          <g stroke="#D9D5CB" stroke-width="1">
-            <line x1="0" y1="60" x2="440" y2="60"/><line x1="0" y1="120" x2="440" y2="120"/>
-            <line x1="0" y1="180" x2="440" y2="180"/><line x1="0" y1="240" x2="440" y2="240"/>
-            <line x1="0" y1="300" x2="440" y2="300"/>
-          </g>
-          <line x1="0" y1="200" x2="120" y2="190" stroke="#16181D" stroke-width="2" stroke-dasharray="6 5"/>
-          <g stroke="#16181D" stroke-width="1.4" fill="none" opacity=".85">
-            <line x1="120" y1="190" x2="440" y2="120"/><line x1="120" y1="190" x2="440" y2="160"/>
-            <line x1="120" y1="190" x2="440" y2="205"/><line x1="120" y1="190" x2="440" y2="250"/>
-            <line x1="120" y1="190" x2="400" y2="340"/><line x1="120" y1="190" x2="330" y2="20"/>
-            <line x1="120" y1="190" x2="440" y2="185"/>
-          </g>
-          <g stroke="#1E4E9C" stroke-width="2.2" fill="none">
-            <line x1="120" y1="190" x2="250" y2="100"/><line x1="250" y1="100" x2="440" y2="40"/>
-            <line x1="250" y1="100" x2="440" y2="88"/>
-          </g>
-          <circle cx="120" cy="190" r="6" fill="#16181D"/>
-          <circle cx="250" cy="100" r="5" fill="#FBFAF6" stroke="#1E4E9C" stroke-width="2"/>
-        </svg>
+    <figure class="fit-fig intro-in" style="--i:1.5">
+      <div class="fit">
+        <canvas id="fit-cv" role="img" aria-label="Animated plot: events accumulate into a histogram with a peak on a falling background, a fitted curve draws through the data points, and a line of code reports that the fit converged. Click to replay."></canvas>
       </div>
-      <figcaption>Fig. 1 — A primary proton interaction and a decay kink, as seen in nuclear emulsion (illustrative).</figcaption>
+      <figcaption>Fig. 1 — Data in, model out: events fill a histogram, and a fit finds the peak (illustrative). Click to replay.</figcaption>
     </figure>
   </div>
 
-  <nav class="paths" aria-label="Portfolio parts">
+
+  <nav class="paths intro-in" style="--i:4" aria-label="Portfolio parts">
     <a class="path path-academic" href="#academic">
       <span class="p-k">Part I · Academic</span>
       <span class="p-t">Particle physics &amp; detector R&amp;D</span>
-      <span class="p-d">DsTau at CERN, a landmine-detector prototype, Monte Carlo methods, publications and talks.</span>
+      <span class="p-d">The DsTau experiment at CERN, detector development for gamma backscatter imaging, Monte Carlo methods, publications and conference contributions.</span>
       <span class="p-go">Read the research ↓</span>
     </a>
     <a class="path path-eng" href="#engineering">
       <span class="p-k">Part II · Engineering</span>
       <span class="p-t">$ AI &amp; software engineering</span>
-      <span class="p-d">LLM agents, enterprise AI, speech and vision models, data pipelines, games and a physics engine.</span>
+      <span class="p-d">LLM-based agents, enterprise AI integration, speech and vision models, large-scale data pipelines and simulation software.</span>
       <span class="p-go">cd ~/engineering ↓</span>
     </a>
   </nav>
 
-  <div class="facts">
+  <div class="facts intro-in" style="--i:5">
     <div class="fact"><div class="k">Experiment</div><div class="v">DsTau / NA65 at CERN</div><div class="d">Researcher since 2022</div></div>
     <div class="fact"><div class="k">Journal</div><div class="v">Eur. Phys. J. C (2025)</div><div class="d">First DsTau physics results</div></div>
     <div class="fact"><div class="k">Talks &amp; posters</div><div class="v">4 international</div><div class="d">Hamburg · Grenoble · Nagoya · Neutrino 2026</div></div>
@@ -394,11 +666,17 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 
 <section id="about" class="section">
   <div class="wrap split">
-    <h2 class="label">01 — About</h2>
+    <div class="about-side">
+      <h2 class="label">01 — About</h2>
+      <figure class="portrait-fig">
+        <img class="portrait" src="assets/emin-cern.jpg" width="800" height="1000" loading="lazy" alt="Emin Yuksel standing on the grass at CERN beside a large blue accelerator magnet on display.">
+        <figcaption>At CERN · October 2023</figcaption>
+      </figure>
+    </div>
     <div class="stack about">
-      <p class="pull">I'm a computational physicist: I care as much about the analysis code as about the physics it reveals.</p>
-      <p class="body-2">I studied physics at Middle East Technical University (BSc, MSc) and am now doing my PhD there. Since 2022 I've been part of the DsTau collaboration at CERN, where I've worked on everything from chemically developing nuclear emulsion films and running beam irradiations to scanning at Nagoya University and analysing the experiment's first results.</p>
-      <p class="body-2">My research leans on simulation and machine learning: Geant4 detector models, Monte Carlo generator comparisons, and boosted decision trees applied to physics problems.</p>
+      <p class="pull">My research lies at the intersection of experimental particle physics and computation: the precise reconstruction of particle interactions, and the machine-learning methods that increasingly drive it.</p>
+      <p class="body-2">I completed my BSc and MSc in Physics at Middle East Technical University (METU), where I am now a PhD candidate. Since 2022 I have been a member of the DsTau (NA65) collaboration at CERN, which studies tau-neutrino production in proton–nucleus interactions. My contributions span the full experimental chain: nuclear-emulsion development, beam irradiation and data taking at the CERN-SPS, emulsion scanning at Nagoya University, and the analysis of the experiment's first physics results.</p>
+      <p class="body-2">During my MSc I developed a new reconstruction method for selecting primary proton interactions in tungsten targets, presented at EPS-HEP 2023 and DIS 2024. My doctoral work continues on DsTau, applying machine-learning techniques to the experimental data and advancing the simulation tools that support the analysis. I am particularly interested in machine learning for particle reconstruction and identification.</p>
     </div>
   </div>
 </section>
@@ -412,7 +690,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
         <div class="what">
           <h3>PhD Researcher in Physics</h3>
           <div class="org">Middle East Technical University · Ankara</div>
-          <p class="body-2">Doctoral research in experimental particle physics, continuing work on DsTau and working on detector R&amp;D in the Gamma Kalkani project.</p>
+          <p class="body-2">Doctoral research in experimental particle physics: machine-learning methods for the analysis of DsTau emulsion data and development of the associated simulation tools, alongside detector R&amp;D in the Gamma Kalkani project.</p>
         </div>
       </article>
       <article class="job">
@@ -420,7 +698,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
         <div class="what">
           <h3>Researcher, DsTau (NA65)</h3>
           <div class="org">CERN · Geneva</div>
-          <p class="body-2">Key role in analysing the experiment's first results. Developed a new reconstruction method for primary proton interactions and compared data against several Monte Carlo generators. Took part in data-taking, emulsion development at CERN and emulsion scanning at Nagoya University.</p>
+          <p class="body-2">Played a key role in the analysis of the experiment's first results. Developed a new reconstruction method for primary proton interactions in tungsten targets and compared the data with several Monte Carlo event generators. Participated in data taking and emulsion development at CERN, and in emulsion scanning with the HTS2 system at Nagoya University.</p>
         </div>
       </article>
       <article class="job">
@@ -428,7 +706,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
         <div class="what">
           <h3>Teaching Assistant, Experimental Physics</h3>
           <div class="org">Atilim University · Ankara</div>
-          <p class="body-2">Part-time lab teaching for engineering students.</p>
+          <p class="body-2">Part-time teaching assistant for experimental physics laboratories for engineering students.</p>
         </div>
       </article>
     </div>
@@ -439,18 +717,57 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
   <div class="wrap research">
     <div class="research-head">
       <div class="label">03 — Research &amp; projects</div>
-      <h2>From emulsion tracks to landmine detection</h2>
+      <h2>From nuclear emulsion to detector development</h2>
     </div>
 
     <article class="feature" id="msc-thesis">
       <figure class="feature-fig">
-        <div class="fig-plate"><img src="assets/msc-multiplicity.png" width="1000" height="1063" loading="lazy" alt="Histogram of charged-track multiplicity at the primary vertex, comparing DsTau data with EPOS, Geant4, Pythia, DPMJET and QGSJET, with an MC-to-data ratio panel below."></div>
-        <figcaption>Charged-track multiplicity at the primary vertex: data (black) against five Monte Carlo generators, with the MC/data ratio below. Thesis Fig. 5.2.</figcaption>
+        <div class="viz" data-cap="msc-cap">
+          <div class="viz-tabs" role="tablist" aria-label="DsTau figures">
+            <button role="tab" id="tab-kink" aria-controls="panel-kink" aria-selected="true">Kink topology</button>
+            <button role="tab" id="tab-mult" aria-controls="panel-mult" aria-selected="false" tabindex="-1">Data vs MC</button>
+          </div>
+          <div class="fig-plate">
+            <div role="tabpanel" id="panel-kink" aria-labelledby="tab-kink" class="kink-plate" data-caption="The DsTau signal: a 400 GeV proton hits tungsten; the Dₛ it produces decays to τ ν<sub>τ</sub>, leaving a ~7 mrad kink in the emulsion. Hover or tap a track.">
+              <svg class="kink" id="kink-svg" viewBox="-6 -8 800 290" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Animated diagram: a 400 GeV proton hits tungsten and produces a Ds and a D meson. The Ds decays to a tau and a tau neutrino, leaving a kink of about 7 milliradians; the tau then decays. The whole chain is about 5 millimetres long.">
+<defs><marker id="kink-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="currentColor" stroke-width="1.6"/></marker></defs>
+<g class="part" data-k="proton" tabindex="0" role="button" aria-label="Proton"><line class="trk proton" data-k="proton" x1="49.0" y1="141.0" x2="49.0" y2="141.0" data-x2="196.5" data-y2="141.0" marker-end="url(#kink-arrow)"/><line class="hit" x1="49.0" y1="141.0" x2="196.5" y2="141.0"/><text class="lbl" x="122.5" y="129.0">proton</text></g>
+<g class="part" data-k="fan" tabindex="0" role="button" aria-label="Other hadrons"><line class="trk fan" data-k="fan" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="267.5" data-y2="68.5"/><line class="hit" x1="196.5" y1="141.0" x2="267.5" y2="68.5"/><line class="trk fan" data-k="fan" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="289.0" data-y2="119.0"/><line class="hit" x1="196.5" y1="141.0" x2="289.0" y2="119.0"/><line class="trk fan" data-k="fan" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="296.5" data-y2="137.5"/><line class="hit" x1="196.5" y1="141.0" x2="296.5" y2="137.5"/><line class="trk fan" data-k="fan" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="289.0" data-y2="161.0"/><line class="hit" x1="196.5" y1="141.0" x2="289.0" y2="161.0"/><line class="trk fan" data-k="fan" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="282.5" data-y2="170.0"/><line class="hit" x1="196.5" y1="141.0" x2="282.5" y2="170.0"/></g>
+<g class="part" data-k="d" tabindex="0" role="button" aria-label="D meson"><line class="trk d" data-k="d" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="523.0" data-y2="169.5"/><line class="hit" x1="196.5" y1="141.0" x2="523.0" y2="169.5"/><text class="lbl" x="376.0" y="186.0">D</text></g>
+<g class="part" data-k="xp" tabindex="0" role="button" aria-label="D decay products"><line class="trk x" data-k="xp" x1="523.0" y1="169.5" x2="523.0" y2="169.5" data-x2="726.5" data-y2="250.5"/><line class="hit" x1="523.0" y1="169.5" x2="726.5" y2="250.5"/><text class="lbl" x="593.0" y="236.0">X′</text></g>
+<g class="part" data-k="ds" tabindex="0" role="button" aria-label="Ds meson"><line class="trk ds" data-k="ds" x1="196.5" y1="141.0" x2="196.5" y2="141.0" data-x2="440.0" data-y2="118.5"/><line class="hit" x1="196.5" y1="141.0" x2="440.0" y2="118.5"/><line class="trk ds-ext" data-k="ds" x1="440.0" y1="118.5" x2="440.0" y2="118.5" data-x2="593.0" data-y2="101.0"/><line class="hit" x1="440.0" y1="118.5" x2="593.0" y2="101.0"/><text class="lbl" x="340.0" y="109.0">D<tspan baseline-shift="sub" font-size="70%">s</tspan></text></g>
+<g class="part" data-k="tau" tabindex="0" role="button" aria-label="Tau lepton"><line class="trk tau" data-k="tau" x1="440.0" y1="118.5" x2="440.0" y2="118.5" data-x2="581.0" data-y2="126.5"/><line class="hit" x1="440.0" y1="118.5" x2="581.0" y2="126.5"/><text class="lbl" x="520.0" y="148.0">τ</text></g>
+<g class="part" data-k="nut" tabindex="0" role="button" aria-label="Tau neutrino"><line class="trk nu" data-k="nut" x1="440.0" y1="118.5" x2="440.0" y2="118.5" data-x2="591.5" data-y2="76.5"/><line class="hit" x1="440.0" y1="118.5" x2="591.5" y2="76.5"/><text class="lbl" x="500.0" y="86.0">ν<tspan baseline-shift="sub" font-size="70%">τ</tspan></text></g>
+<g class="part" data-k="x" tabindex="0" role="button" aria-label="Tau decay products"><line class="trk x" data-k="x" x1="581.0" y1="126.5" x2="581.0" y2="126.5" data-x2="726.5" data-y2="83.0"/><line class="hit" x1="581.0" y1="126.5" x2="726.5" y2="83.0"/><text class="lbl" x="690.0" y="121.0">X</text></g>
+<g class="part" data-k="nubar" tabindex="0" role="button" aria-label="Tau antineutrino"><line class="trk nu" data-k="nubar" x1="581.0" y1="126.5" x2="581.0" y2="126.5" data-x2="723.5" data-y2="161.5"/><line class="hit" x1="581.0" y1="126.5" x2="723.5" y2="161.5"/><text class="lbl" x="659.0" y="176.0">ν̄<tspan baseline-shift="sub" font-size="70%">τ</tspan></text></g>
+<g class="part" data-k="kink" tabindex="0" role="button" aria-label="Kink angle">
+<path class="kink-arc" d="M521.5 111.0 Q524.5 117.25 521.5 123.5"/>
+<line class="kink-lead" x1="634.0" y1="35.0" x2="530.0" y2="112.5" marker-end="url(#kink-arrow)"/>
+<line class="hit" x1="634.0" y1="35.0" x2="530.0" y2="112.5"/>
+<text class="lbl lbl-sm" x="595.0" y="26.0">~7 mrad</text></g>
+<g class="part" data-k="scale" tabindex="0" role="button" aria-label="Scale">
+<line class="scale" x1="196.0" y1="250.5" x2="559.0" y2="250.5" marker-start="url(#kink-arrow)" marker-end="url(#kink-arrow)"/>
+<line class="hit" x1="196.0" y1="250.5" x2="559.0" y2="250.5"/>
+<text class="lbl" x="331.0" y="244.0">~5 mm</text></g>
+<circle class="vtx" cx="196.5" cy="141.0" r="3.4"/>
+</svg>
+              <div class="kink-info">
+          <div class="kink-head"><p class="kink-title" id="kink-title">Tau-neutrino production</p>
+            <button type="button" class="kink-replay" id="kink-replay" aria-label="Replay the animation">↻ Replay</button></div>
+          <p class="kink-text" id="kink-text" aria-live="polite">Hover or tap a track to see what it is.</p>
+        </div>
+            </div>
+            <div role="tabpanel" id="panel-mult" aria-labelledby="tab-mult" hidden data-caption="Charged-track multiplicity at the primary vertex: data (black) against five Monte Carlo generators, with the MC/data ratio below. Thesis Fig. 5.2.">
+              <img src="assets/msc-multiplicity.png" width="1000" height="1063" loading="lazy" alt="Histogram of charged-track multiplicity at the primary vertex, comparing DsTau data with EPOS, Geant4, Pythia, DPMJET and QGSJET, with an MC-to-data ratio panel below.">
+            </div>
+          </div>
+        </div>
+        <figcaption id="msc-cap">The DsTau signal: a 400 GeV proton hits tungsten; the Dₛ it produces decays to τ ν<sub>τ</sub>, leaving a ~7 mrad kink in the emulsion. Hover or tap a track.</figcaption>
       </figure>
       <div class="feature-body">
         <div class="meta">MSc thesis · METU · 2024</div>
         <h3>Study of proton interactions in the DsTau (NA65) experiment at the CERN-SPS</h3>
-        <p>The first analysis of DsTau's 2018 run. I developed <em>proton linking</em>, a method that follows each beam proton from the front of the emulsion module through the whole detector, so primary interactions in each tungsten target can be selected cleanly. Efficiencies are parametrised as a function of track density and taken from data, and the reconstructed vertices are compared with Monte Carlo event generators in multiplicity, track angle and impact parameter.</p>
+        <p>Analysis of the DsTau 2018 pilot-run data. I developed <em>proton linking</em>, a reconstruction method that follows each beam proton from the upstream edge of the emulsion module through the full detector, enabling a clean selection of primary interactions in each tungsten target. Efficiencies are parametrised as a function of track density and determined from data, and the reconstructed vertices are compared with Monte Carlo event generators in multiplicity, track angle and impact parameter.</p>
         <dl class="results">
           <div><dt>1.08 ± 0.01 %/mm</dt><dd>Proton interaction rate in tungsten, data (EPOS MC: 1.06 ± 0.01)</dd></div>
           <div><dt>EPOS</dt><dd>Best overall match to data in multiplicity and track angle</dd></div>
@@ -464,16 +781,72 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 
     <article class="feature feature-flip" id="gamma-kalkani">
       <figure class="feature-fig">
-        <div class="fig-plate fig-stack">
-          <img src="assets/gamma-raytrace.png" width="1071" height="622" loading="lazy" alt="Geant4 visualisation of gamma-ray tracks leaving the collimated detector head, entering soil and scattering off a buried star-shaped mine.">
-          <img src="assets/gamma-star-reco.jpg" width="1280" height="294" loading="lazy" alt="Four 2D backscatter intensity maps of the star-shaped mine, the shape becoming clearer from left to right as statistics increase.">
+        <div class="viz" id="gamma-viz" data-cap="gamma-cap">
+          <div class="viz-tabs" role="tablist" aria-label="Detector views">
+            <button role="tab" id="tab-3d" aria-controls="panel-3d" aria-selected="true">3D model</button>
+            <button role="tab" id="tab-ray" aria-controls="panel-ray" aria-selected="false" tabindex="-1">Geant4</button>
+            <button role="tab" id="tab-reco" aria-controls="panel-reco" aria-selected="false" tabindex="-1">Reconstruction</button>
+          </div>
+          <div class="fig-plate">
+            <div role="tabpanel" id="panel-3d" aria-labelledby="tab-3d" data-caption="3D model built from the P140 detector drawing, with one quadrant cut away to show the collimators and the source. Drag to rotate; “Explode” separates the parts.">
+              <div class="det3d">
+                <canvas id="det3d" role="img" aria-label="Rotating cut-away 3D model of the detector: a shielded cylindrical housing holding a LYSO disk with SiPMs on both faces, a cone-shaped upper collimator above a sodium-22 source, a lower collimator opening toward the soil, and two stacked plastic scintillator rings with SiPMs around the outside, above a mine buried in the soil."></canvas>
+                <canvas id="det3d-labels" aria-hidden="true"></canvas>
+                <div class="det3d-ctrl">
+                  <button type="button" id="det3d-explode" aria-pressed="false">Explode</button>
+                  <button type="button" id="det3d-cut" aria-pressed="true">Cut-away</button>
+                </div>
+                <span class="det3d-hint" aria-hidden="true">drag to rotate</span>
+              </div>
+            </div>
+            <div role="tabpanel" id="panel-ray" aria-labelledby="tab-ray" hidden data-caption="Geant4, front view: collimated gammas enter the soil and Compton-scatter off the buried star-shaped mine.">
+              <div class="g4">
+                <img id="g4-img" src="assets/g4-front.png" width="1071" height="622" loading="lazy" alt="Geant4 front view: the detector above the soil with green gamma tracks spraying down onto a red star-shaped mine and scattering.">
+                <div class="g4-thumbs" role="group" aria-label="Geant4 views">
+                  <button type="button" aria-pressed="true" data-src="assets/g4-front.png" data-w="1071" data-h="622"
+                    data-alt="Geant4 front view: the detector above the soil with green gamma tracks spraying down onto a red star-shaped mine and scattering."
+                    data-cap="Geant4, front view: collimated gammas enter the soil and Compton-scatter off the buried star-shaped mine.">
+                    <img src="assets/g4-front.png" alt="" loading="lazy"><span>Front</span></button>
+                  <button type="button" aria-pressed="false" data-src="assets/g4-side.png" data-w="925" data-h="537"
+                    data-alt="Geant4 side view: tracks fan out from the source through the collimator between the backscatter rings toward the mine on the right."
+                    data-cap="Geant4, side view: tracks fan out from the source, through the collimator and between the two backscatter rings, toward the mine.">
+                    <img src="assets/g4-side.png" alt="" loading="lazy"><span>Side</span></button>
+                  <button type="button" aria-pressed="false" data-src="assets/g4-angle.png" data-w="662" data-h="429"
+                    data-alt="Geant4 angled view: the cylindrical housing on a disk and the blue backscatter rings lined with SiPMs, with the star-shaped mine beyond."
+                    data-cap="Geant4, angled view: the housing and the backscatter rings lined with SiPMs, with the star-shaped mine beyond.">
+                    <img src="assets/g4-angle.png" alt="" loading="lazy"><span>Angled</span></button>
+                </div>
+              </div>
+            </div>
+            <div role="tabpanel" id="panel-reco" aria-labelledby="tab-reco" hidden data-caption="Opening the collimator widens the field of view (17 → 84 mm) but lowers the star's five-fold contrast |m=5| (0.41 → 0.25) and adds background. Drag the slider to compare.">
+              <div class="star-viewer" id="star-viewer">
+                <p class="star-title">Contrast image of a known star · synthetic beam, real reconstruction code</p>
+                <div class="star-frames">
+                  <img src="assets/gamma-star-1.png" width="503" height="478" loading="lazy" alt="" data-i="1" class="is-top">
+                  <img src="assets/gamma-star-2.png" width="503" height="478" loading="lazy" alt="" data-i="2">
+                  <img src="assets/gamma-star-3.png" width="503" height="478" loading="lazy" alt="" data-i="3">
+                  <img src="assets/gamma-star-4.png" width="503" height="478" loading="lazy" alt="" data-i="4">
+                </div>
+                <dl class="star-stats" aria-live="polite">
+                  <div><dt>Setting</dt><dd id="star-name">As built (measured)</dd></div>
+                  <div><dt>Field of view</dt><dd id="star-fov">17 mm</dd></div>
+                  <div><dt>Star contrast |m=5|</dt><dd id="star-m5">0.410</dd></div>
+                </dl>
+                <div class="star-ctrl">
+                  <label for="star-range" class="star-label">Collimator opening <output id="star-out">as built</output></label>
+                  <input type="range" id="star-range" min="1" max="4" step="0.01" value="1" aria-valuetext="As built: field of view 17 millimetres, star contrast 0.410">
+                  <div class="star-ticks" aria-hidden="true"><span>as built</span><span>2×</span><span>3.5×</span><span>5× open</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <figcaption>Top: Geant4 ray tracing of collimated gammas scattering off a buried star-shaped mine. Bottom: 2D backscatter reconstructions of the same mine with increasing statistics.</figcaption>
+        <figcaption id="gamma-cap">3D model built from the P140 detector drawing, with one quadrant cut away to show the collimators and the source. Drag to rotate; “Explode” separates the parts.</figcaption>
       </figure>
       <div class="feature-body">
         <div class="meta">Gamma Kalkani · 2026 — now</div>
         <h3>A portable dual-gamma backscatter detector for plastic landmines</h3>
-        <p>Metal detectors miss minimum-metal and plastic anti-personnel mines. This detector sends collimated gammas from a <sup>22</sup>Na source into the soil and reads the Compton backscatter with LYSO scintillators and SiPM arrays, picking up the density and Z<sub>eff</sub> contrast between explosive and soil. I led the full 3D Geant4 model (source, tungsten/lead collimator, scintillators and SiPM rings) and am now building the prototype around it: custom SiPM boards with time-over-threshold front-ends and an FPGA readout.</p>
+        <p>Conventional metal detectors fail to detect minimum-metal and plastic anti-personnel mines. This portable detector irradiates the soil with collimated gamma rays from a <sup>22</sup>Na source and measures the Compton backscatter with LYSO scintillators and SiPM arrays, exploiting the density and Z<sub>eff</sub> contrast between explosives and soil. I led the full 3D Geant4 simulation and feasibility study (source, tungsten/lead collimator, scintillators and SiPM rings) and am now building the prototype: custom SiPM readout boards with time-over-threshold front-ends and an FPGA-based data acquisition.</p>
         <dl class="results">
           <div><dt>Star mine</dt><dd>Irregular mine shape resolved against soil in simulated 2D scans</dd></div>
           <div><dt>16 SiPMs</dt><dd>Circular readout board fabricated to match the Geant4 pixel layout</dd></div>
@@ -495,7 +868,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
       <div class="feature-body">
         <div class="meta">BOOST-NLO · 2026</div>
         <h3>Weight smoothing in NLO Monte Carlo with gradient-boosted trees</h3>
-        <p>NLO generators with MC@NLO matching produce a fraction of negatively weighted events, which costs statistical power and CPU time. I treated the subtraction weights as a regression problem and trained XGBoost models with a custom asymmetric loss to smooth them for Drell-Yan, bb̄ and tt̄ production, benchmarked against Born spreading. A single model trained on mixed processes failed because of their very different cross-section scales, so the final pipeline routes each process to its own model.</p>
+        <p>Next-to-leading-order event generators with MC@NLO matching produce a fraction of negatively weighted events, which reduces the statistical power of simulated samples and increases their computational cost. I formulated weight smoothing as a regression problem and trained gradient-boosted decision trees (XGBoost) with a custom asymmetric loss for Drell-Yan, bb̄ and tt̄ production, benchmarked against Born spreading. Because a single model trained on mixed processes could not accommodate their widely different cross-section scales, the final pipeline routes each process to a dedicated model.</p>
         <dl class="results">
           <div><dt>0%</dt><dd>Negative-weight fraction after smoothing, per process and in the routed pipeline</dd></div>
           <div><dt>≤ 0.8%</dt><dd>Raw cross-section shift before a global rescale (Drell-Yan ~0%, bb̄ 0.1%, tt̄ 0.8%)</dd></div>
@@ -507,15 +880,11 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
       </div>
     </article>
 
-    <article class="feature feature-flip" id="bsc-project">
-      <figure class="feature-fig">
-        <div class="fig-plate"><img src="assets/bsc-roc.png" width="1200" height="634" loading="lazy" alt="ROC curve of background rejection versus signal efficiency for Likelihood, MLP and Fisher classifiers."></div>
-        <figcaption>Background rejection vs. signal efficiency for the three TMVA classifiers. Report Fig. 13.</figcaption>
-      </figure>
+    <article class="feature feature-nofig" id="bsc-project">
       <div class="feature-body">
         <div class="meta">BSc graduation project · METU · 2021</div>
         <h3>Study of Ds decays with machine learning techniques</h3>
-        <p>A simulation study for DsTau before data-taking. I generated 400 GeV proton–nucleus interactions with Pythia for the Ds → τ signal and FLUKA for the hadronic background, computed kink angles and flight lengths from the particle momenta and vertices, and stored them as ROOT trees. Likelihood, Fisher and MLP classifiers in TMVA then separated signal from background using those two variables.</p>
+        <p>A simulation study carried out ahead of DsTau data taking. I generated 400 GeV proton–nucleus interactions with Pythia for the Ds → τ signal and used FLUKA for the hadronic background, computed kink angles and flight lengths from particle momenta and decay vertices, and stored them in ROOT trees. Likelihood, Fisher and MLP classifiers in TMVA were then used to separate signal from background with these two variables.</p>
         <dl class="results">
           <div><dt>68%</dt><dd>Signal efficiency with the Likelihood classifier</dd></div>
           <div><dt>0.773</dt><dd>ROC integral, Likelihood (MLP 0.747, Fisher 0.698)</dd></div>
@@ -523,6 +892,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
         </dl>
         <div class="feature-links">
           <a class="btn btn-primary" href="https://doi.org/10.13140/RG.2.2.23462.48962">Read the report ↗</a>
+          <a class="btn-link" href="https://drive.google.com/file/d/1Aag9omOxkrNA61H7WO4LMH7slPTnVE6Z/view">PDF on Google Drive ↗</a>
         </div>
       </div>
     </article>
@@ -535,12 +905,13 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
     <div class="stack" style="gap:16px">
       <h2 class="label">04 — Publications</h2>
       <a href="https://orcid.org/0009-0008-7861-1879" style="font-size:15px;font-weight:500">Full list on ORCID ↗</a>
+      <a href="https://www.researchgate.net/profile/Emin-Yueksel" style="font-size:15px;font-weight:500">ResearchGate ↗</a>
     </div>
     <div class="stack">
-      <div class="pub"><div class="year">2025</div><div><div class="title">Study of Proton-Nucleus Interactions in the DsTau/NA65 Experiment at the CERN-SPS</div><div class="venue">Eur. Phys. J. C 85 (2025) 230 · DsTau Collaboration</div></div></div>
-      <div class="pub"><div class="year">2024</div><div><div class="title">NA65 (DsTau): Study of tau neutrino production in p-A interactions</div><div class="venue">Proceedings of Science · DIS2024, Grenoble</div></div></div>
-      <div class="pub"><div class="year">2023</div><div><div class="title">Development of proton beam irradiation system for the NA65/DsTau experiment</div><div class="venue">Journal article · [ADD JOURNAL]</div></div></div>
-      <div class="pub"><div class="year">2023</div><div><div class="title">NA65 (DsTau): Study of Tau Neutrino Production in p-A Interactions</div><div class="venue">Proceedings of Science · EPS-HEP 2023, Hamburg</div></div></div>
+      <div class="pub"><div class="year">2025</div><div><a class="title" href="https://doi.org/10.1140/epjc/s10052-025-13928-1">Study of Proton-Nucleus Interactions in the DsTau/NA65 Experiment at the CERN-SPS <span class="pub-arrow" aria-hidden="true">↗</span></a><div class="venue">Eur. Phys. J. C 85 (2025) 230 · DsTau Collaboration</div></div></div>
+      <div class="pub"><div class="year">2024</div><div><a class="title" href="https://pos.sissa.it/469/186/pdf">NA65 (DsTau): Study of tau neutrino production in p-A interactions <span class="pub-arrow" aria-hidden="true">↗</span></a><div class="venue">PoS (DIS2024) 186 · Grenoble</div></div></div>
+      <div class="pub"><div class="year">2023</div><div><a class="title" href="https://iopscience.iop.org/article/10.1088/1748-0221/18/10/P10008">Development of proton beam irradiation system for the NA65/DsTau experiment <span class="pub-arrow" aria-hidden="true">↗</span></a><div class="venue">JINST 18 (2023) P10008</div></div></div>
+      <div class="pub"><div class="year">2023</div><div><a class="title" href="https://pos.sissa.it/449/144/pdf">NA65 (DsTau): Study of Tau Neutrino Production in p-A Interactions <span class="pub-arrow" aria-hidden="true">↗</span></a><div class="venue">PoS (EPS-HEP2023) 144 · Hamburg</div></div></div>
     </div>
   </div>
 </section>
@@ -594,22 +965,42 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
 </section>
 </div>
 
+<!-- transition: scroll-driven head-on collision between Part I and Part II (reversible) -->
+<canvas class="beamline" id="beamline" aria-hidden="true"></canvas>
+<div class="shift-wrap" id="shift-wrap">
+  <div class="shift" aria-hidden="true">
+    <canvas class="collider" id="collider"></canvas>
+    <span class="ev-top">event 000001 · physics × software · illustrative</span>
+    <span class="ev-bot">tracks → stdout</span>
+  </div>
+</div>
 <!-- ======================= PART II — ENGINEERING ======================= -->
 <div id="engineering" class="part-eng">
   <section class="wrap eng-intro" aria-labelledby="eng-title">
-    <div class="term" role="img" aria-label="Terminal window showing the commands cd ~/engineering and whoami">
+    <div class="term">
       <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>emin@phyxilo: ~/engineering</span></div>
-      <div class="term-body" aria-hidden="true">
-        <span class="ln"><span class="prompt">emin@phyxilo:~</span>cd ~/engineering</span>
-        <span class="ln"><span class="prompt">emin@phyxilo:~/engineering</span>whoami</span>
-        <span class="ln t-dim">emin — ML &amp; data engineer · independent AI advisor · game dev since 2018</span>
-        <span class="ln"><span class="prompt">emin@phyxilo:~/engineering</span><span class="cursor"></span></span>
+      <div class="term-body" id="boot" aria-hidden="true">
+        <span class="ln"><span class="root-p">root [0]</span> .q</span>
+        <span class="ln"><span class="ok">[  ok  ]</span> <span class="t-dim">saved session: 4 publications, 4 talks, 1 thesis</span></span>
+        <span class="ln"><span class="ok">[  ok  ]</span> <span class="t-dim">font: Newsreader → JetBrains Mono</span></span>
+        <span class="ln"><span class="ok">[  ok  ]</span> <span class="t-dim">theme: paper → dark</span></span>
+        <span class="ln"><span class="ok">[  ok  ]</span> <span class="t-dim">loading llm.so, speech.so, vision.so, gamedev.so</span></span>
+        <span class="ln"><span class="prompt">emin@phyxilo:~</span><span class="typed">cd ~/engineering</span></span>
+        <span class="ln"><span class="prompt">emin@phyxilo:~/engineering</span><span class="typed">whoami</span></span>
+        <span class="ln t-dim">emin — machine-learning engineer · independent AI advisor · physicist (METU, CERN)</span>
+      </div>
+      <div class="term-io" id="term-io">
+        <div class="term-out" id="term-out" aria-live="polite"></div>
+        <form class="term-line" id="term-form" autocomplete="off">
+          <label for="term-in" class="prompt">emin@phyxilo:~/engineering</label>
+          <input id="term-in" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command — type help" placeholder="type help">
+        </form>
       </div>
     </div>
     <div class="eng-title">
       <span class="part-no">// Part II</span>
       <h2 id="eng-title">AI &amp; software engineering</h2>
-      <p>The same habits that analyse detector data — clean pipelines, careful evaluation, code that others can run — applied to LLM systems, speech and vision models, and interactive software.</p>
+      <p>The methods of experimental physics — rigorous data handling, careful validation and reproducible code — applied to large language models, speech and vision systems, and data pipelines in industry.</p>
     </div>
   </section>
 
@@ -620,8 +1011,8 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
         <article class="log-entry">
           <div class="log-head"><span class="ts">[2026-07 → now]</span><h3>Independent AI Advisor</h3><span class="at">@ self-employed, Ankara</span></div>
           <ul>
-            <li>Strategic AI and machine-learning advisory for enterprise clients.</li>
-            <li>EGESA Holding: architecting a conversational AI assistant integrated directly into the company's ERP system, to automate data retrieval and streamline internal workflows.</li>
+            <li>Strategic AI and machine-learning advisory for enterprise clients, bridging computational research and business operations.</li>
+            <li>EGESA Holding: architecting the integration of a conversational AI assistant into the company's enterprise resource planning (ERP) system to automate data retrieval, streamline internal communication and optimise operational workflows.</li>
           </ul>
         </article>
         <article class="log-entry">
@@ -631,7 +1022,7 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
             <li>Scraped and curated large-scale datasets for training LLMs.</li>
             <li>Trained a Whisper speech-recognition model on Turkish-language audio collected from online platforms.</li>
             <li>Built LLM-based agents and compilers that automate complex multi-step tasks, and an LLM-powered assistant for diverse real-world workflows.</li>
-            <li>Designed human detection and tracking algorithms on top of pretrained vision models.</li>
+            <li>Designed and implemented human detection and tracking algorithms using pretrained vision models.</li>
           </ul>
         </article>
       </div>
@@ -642,45 +1033,51 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
     <div class="wrap t-split">
       <div class="cmd"><span class="n">02 · projects</span><span class="c">ls ~/projects</span><a href="https://github.com/Phyxilo" style="margin-top:10px">github.com/Phyxilo ↗</a></div>
       <div class="repos">
-        <article class="repo">
+        <article class="repo" id="p-erp-assistant">
+          <div class="demo" data-demo="erp" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>erp-assistant</div>
           <h3>Conversational AI inside an ERP</h3>
-          <p>An assistant that lets staff query and act on ERP data in plain language, cutting manual data retrieval and internal back-and-forth.</p>
+          <p>A conversational interface to the company's ERP system that allows staff to retrieve and act on operational data in natural language, reducing manual data retrieval.</p>
           <div class="meta">2026 — now · EGESA Holding</div>
           <ul class="tags"><li>llm</li><li>erp-integration</li><li>architecture</li></ul>
         </article>
-        <article class="repo">
+        <article class="repo" id="p-llm-agents">
+          <div class="demo" data-demo="agent" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>llm-agents</div>
           <h3>Agents and compilers for multi-step tasks</h3>
-          <p>LLM-based agents that break complex tasks into steps and carry them out automatically, plus a general-purpose assistant for real-world workflows.</p>
+          <p>LLM-based agents and compilers that decompose complex tasks into executable steps, together with a general-purpose assistant for real-world workflows.</p>
           <div class="meta">2024 — 2025 · HyperbeeAI</div>
           <ul class="tags"><li>llm</li><li>agents</li><li>python</li></ul>
         </article>
-        <article class="repo">
+        <article class="repo" id="p-whisper-tr">
+          <div class="demo" data-demo="asr" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>whisper-tr</div>
           <h3>Turkish speech recognition</h3>
-          <p>Collected Turkish-language audio from online platforms and trained a Whisper model on it.</p>
+          <p>Collection of Turkish-language speech data from online platforms and training of a Whisper speech-recognition model on it.</p>
           <div class="meta">2024 — 2025 · HyperbeeAI</div>
           <ul class="tags"><li>speech</li><li>whisper</li><li>data-collection</li></ul>
         </article>
-        <article class="repo">
+        <article class="repo" id="p-llm-data">
+          <div class="demo" data-demo="data" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>llm-data</div>
           <h3>Synthetic and scraped LLM training data</h3>
-          <p>Pipelines for generating synthetic training data and for scraping and curating large-scale datasets used to train language models.</p>
+          <p>Pipelines for generating high-quality synthetic training data and for scraping and curating large-scale datasets for language-model training.</p>
           <div class="meta">2024 — 2025 · HyperbeeAI</div>
           <ul class="tags"><li>synthetic-data</li><li>scraping</li><li>curation</li></ul>
         </article>
-        <article class="repo">
+        <article class="repo" id="p-vision-tracking">
+          <div class="demo" data-demo="track" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>vision-tracking</div>
           <h3>Human detection and tracking</h3>
-          <p>Detection and tracking algorithms built on pretrained AI models.</p>
+          <p>Human detection and tracking algorithms built on pretrained deep-learning models.</p>
           <div class="meta">2024 — 2025 · HyperbeeAI</div>
           <ul class="tags"><li>computer-vision</li><li>tracking</li></ul>
         </article>
-        <article class="repo">
+        <article class="repo" id="p-games">
+          <div class="demo" data-demo="physics" aria-hidden="true"></div>
           <div class="rp"><span class="t-faint">~/projects/</span>games</div>
           <h3>Game jams, prototypes and a physics engine</h3>
-          <p>Building games with a team since 2018: game mechanics, 3D models, shaders, VFX and animation. Also wrote a small physics engine in OpenGL.</p>
+          <p>Game development with a team since 2018, including game-jam entries and prototypes: gameplay mechanics, 3D modelling, shaders, VFX and animation. Also developed a simple physics engine in OpenGL.</p>
           <div class="meta">2018 — now · team &amp; personal</div>
           <ul class="tags"><li>unity</li><li>c#</li><li>blender</li><li>opengl</li></ul>
         </article>
@@ -688,9 +1085,22 @@ figcaption{font-family:var(--mono);font-size:12px;color:var(--muted)}
     </div>
   </section>
 
+  <section id="eng-repos" class="t-section">
+    <div class="wrap t-split">
+      <div class="cmd"><span class="n">03 · repositories</span><span class="c">gh repo list Phyxilo --public</span></div>
+      <div class="gh">
+        <p class="gh-note t-dim"># Live from GitHub. Most of my work, including research code and client projects, is kept in private repositories; only public ones are listed here.</p>
+        <ul class="gh-list" id="gh-list" aria-live="polite">
+          <li class="gh-status t-faint">fetching public repositories…</li>
+        </ul>
+        <a class="gh-more" href="https://github.com/Phyxilo">→ github.com/Phyxilo</a>
+      </div>
+    </div>
+  </section>
+
   <section id="eng-stack" class="t-section">
     <div class="wrap t-split">
-      <div class="cmd"><span class="n">03 · stack</span><span class="c">cat stack.toml</span></div>
+      <div class="cmd"><span class="n">04 · stack</span><span class="c">cat stack.toml</span></div>
 <pre class="code"><span class="c"># tools I reach for</span>
 <span class="k">[languages]</span>
 core     = [<span class="s">"python"</span>, <span class="s">"c++"</span>, <span class="s">"c#"</span>]
@@ -711,33 +1121,102 @@ quantum  = [<span class="s">"qiskit"</span>]</pre>
 
   <section id="eng-certs" class="t-section">
     <div class="wrap t-split">
-      <div class="cmd"><span class="n">04 · certifications</span><span class="c">ls certs/</span></div>
+      <div class="cmd"><span class="n">05 · certifications</span><span class="c">ls certs/</span></div>
       <ul class="certs">
+        <li><span class="ts">2024-04</span><a href="https://drive.google.com/file/d/1lq9R_3j5uJt3aO7h4FpotRMO4daz7EoI/view?usp=drive_link">DIS2024 — Workshop on Deep Inelastic Scattering</a><span class="who">DIS2024</span></li>
+        <li><span class="ts">2024-03</span><a href="https://drive.google.com/file/d/1MPG0sT_aJoUYx1v8DF5tvddA4nxQJpsU/view?usp=drive_link">QNickel — Quantum Computing &amp; Programming</a><span class="who">QWorld</span></li>
         <li><span class="ts">2024-02</span><a href="https://www.coursera.org/account/accomplishments/verify/B6S46LG7BRRT">Structuring Machine Learning Projects</a><span class="who">DeepLearning.AI</span></li>
         <li><span class="ts">2023-09</span><a href="https://www.coursera.org/account/accomplishments/verify/BNA95UZBU42A">Improving Deep Neural Networks</a><span class="who">DeepLearning.AI</span></li>
+        <li><span class="ts">2023-01</span><a href="https://drive.google.com/file/d/1kSxe3kvopbn38ey7raPQFoiJ_uBJ3XBS/view?usp=drive_link">QCOURSE 511-2</a><span class="who">QWorld</span></li>
+        <li><span class="ts">2022-11</span><a href="https://drive.google.com/file/d/1vszFNi9Cakxrj3-y0MA5HTUfRD6WUxmB/view?usp=drive_link">QNickel — Quantum Computing &amp; Programming</a><span class="who">QWorld</span></li>
         <li><span class="ts">2022-10</span><a href="https://www.coursera.org/account/accomplishments/verify/22ZJR6AFGP62">Neural Networks and Deep Learning</a><span class="who">DeepLearning.AI</span></li>
-        <li><span class="ts">2022 — 2024</span><span>Quantum computing &amp; programming: QBronze, QSilver, QNickel, QCourse 511</span><span class="who">QWorld</span></li>
+        <li><span class="ts">2022-09</span><a href="https://drive.google.com/file/d/1Ijc3oNS0H5ap9YnMU4NtGIqgZK10dHE2/view?usp=drive_link">QSilver — Quantum Computing &amp; Programming</a><span class="who">QWorld</span></li>
+        <li><span class="ts">2022-08</span><a href="https://drive.google.com/file/d/1CUmpZcVJMfBvzZsEDLHMS5ai139VEV7r/view?usp=drive_link">QBronze — Quantum Computing &amp; Programming</a><span class="who">QWorld</span></li>
+        <li><span class="ts">2022-07</span><a href="https://drive.google.com/file/d/1LwNaVSAQ612jduQvmZ_W1CzymHgc5kJJ/view?usp=drive_link">QPrep Workshop</a><span class="who">QWorld</span></li>
       </ul>
     </div>
   </section>
 </div>
+
+<!-- ======================= PART III — VENTURES ======================= -->
+<section id="ventures" class="ventures" aria-labelledby="ventures-title">
+  <div class="wrap">
+    <header class="v-head">
+      <span class="v-no">// Part III</span>
+      <h2 id="ventures-title">Ventures</h2>
+      <p>Two independent ventures that apply generative AI to game development and to education. Both are <strong>open to investment and partnership</strong>.</p>
+    </header>
+
+    <article class="venture" id="p-prompt-to-game">
+      <div class="v-body">
+        <div class="v-kicker"><span class="v-dot"></span>in development · open to investment</div>
+        <h3>From a prompt to a playable game</h3>
+        <p class="v-lede">An LLM-assisted game development pipeline that turns a written concept into a playable game.</p>
+        <dl class="v-pitch">
+          <div><dt>Problem</dt><dd>Producing even a small game requires game design, 2D art, 3D modelling, animation and engineering, typically months of work by a multidisciplinary team.</dd></div>
+          <div><dt>Product</dt><dd>From a single prompt, the system drafts the game design document, generates the visuals, 3D models and animations, and builds the game in the engine of choice.</dd></div>
+        </dl>
+        <ol class="v-steps">
+          <li><b>Prompt</b><span>your idea, in plain words</span></li>
+          <li><b>GDD</b><span>design document</span></li>
+          <li><b>Assets</b><span>visuals · 3D · animation</span></li>
+          <li><b>Build</b><span>Unity · Unreal · Godot</span></li>
+        </ol>
+        <div class="v-cta">
+          <a class="v-btn" href="mailto:eminyuksel97@gmail.com?subject=Investment%20inquiry%20%E2%80%94%20prompt-to-game">Request the pitch deck</a>
+          <a class="v-link" href="#contact">or get in touch →</a>
+        </div>
+      </div>
+      <div class="v-demo"><div class="demo" data-demo="gamegen" aria-hidden="true"></div></div>
+    </article>
+
+    <article class="venture venture-flip" id="p-adaptive-tutor">
+      <div class="v-body">
+        <div class="v-kicker"><span class="v-dot"></span>in development · open to investment</div>
+        <h3>A personal tutor for every Turkish student</h3>
+        <p class="v-lede">A study assistant aligned with the national curriculum that adapts to each student.</p>
+        <dl class="v-pitch">
+          <div><dt>Problem</dt><dd>Classroom instruction proceeds at a single pace; individual learning gaps often remain unnoticed until examinations, and private tutoring is costly.</dd></div>
+          <div><dt>Product</dt><dd>The system generates questions from the MEB curriculum (müfredat) for each student, tracks topic-level mastery, and prepares targeted material to address individual weaknesses.</dd></div>
+        </dl>
+        <ol class="v-steps">
+          <li><b>Curriculum</b><span>MEB müfredatı</span></li>
+          <li><b>Questions</b><span>per student</span></li>
+          <li><b>Tracking</b><span>finds weak topics</span></li>
+          <li><b>Content</b><span>targets the gaps</span></li>
+        </ol>
+        <div class="v-cta">
+          <a class="v-btn" href="mailto:eminyuksel97@gmail.com?subject=Investment%20inquiry%20%E2%80%94%20adaptive-tutor">Request the pitch deck</a>
+          <a class="v-link" href="#contact">or get in touch →</a>
+        </div>
+      </div>
+      <div class="v-demo"><div class="demo" data-demo="tutor" aria-hidden="true"></div></div>
+    </article>
+  </div>
+</section>
 </main>
 
 <footer id="contact" class="contact">
   <div class="wrap inner">
     <div style="display:flex;flex-direction:column;gap:18px">
-      <div class="cmd"><span class="n">05 · contact</span><span class="c">./contact --email</span></div>
-      <h2>Let's talk physics, data or AI.</h2>
-      <a class="email" href="mailto:eyuksel@cern.ch">eyuksel@cern.ch</a>
+      <div class="cmd"><span class="n">06 · contact</span><span class="c">./contact --email</span></div>
+      <h2>Research collaborations, advisory work and investment enquiries.</h2>
+      <dl class="reach">
+        <div><dt>email</dt><dd><a class="email" href="mailto:eyuksel@cern.ch">eyuksel@cern.ch</a></dd></div>
+        <div><dt>email</dt><dd><a class="email" href="mailto:eminyuksel97@gmail.com">eminyuksel97@gmail.com</a></dd></div>
+        <div><dt>phone</dt><dd><a class="email" href="tel:+905436651154">+90 543 665 11 54</a></dd></div>
+      </dl>
     </div>
     <div class="socials">
       <a href="https://github.com/Phyxilo">github</a>
       <a href="https://www.linkedin.com/in/eminyuksel/">linkedin</a>
       <a href="https://orcid.org/0009-0008-7861-1879">orcid</a>
+      <a href="https://www.researchgate.net/profile/Emin-Yueksel">researchgate</a>
       <a href="https://x.com/Phyxilo">x / twitter</a>
     </div>
     <div class="footer-row">
       <span>Ankara, Türkiye · CERN, Geneva</span>
+      <span class="visits" id="visits" hidden></span>
       <span>© 2026 Emin Yuksel</span>
     </div>
   </div>
@@ -748,14 +1227,884 @@ quantum  = [<span class="s">"qiskit"</span>]</pre>
   var header=document.getElementById('site-header');
   var eng=document.getElementById('engineering');
   if(!header||!eng) return;
+  var shift=document.querySelector('.shift');
+  /* Dark header once the header's bottom edge passes the collision point (the amber vertex),
+     which sits at the vertical centre of the transition band. While the band is pinned the
+     vertex stays mid-screen, so the switch happens as the band scrolls away. Reversible. */
   function update(){
-    var h=header.offsetHeight;
-    header.classList.toggle('is-term', eng.getBoundingClientRect().top <= h);
+    var h=header.offsetHeight, dark=eng.getBoundingClientRect().top<=h;
+    if(!dark && shift){ var r=shift.getBoundingClientRect(); dark=r.top+r.height/2<=h; }
+    header.classList.toggle('is-term', dark);
   }
+  window.__updateHeader=update;
   window.addEventListener('scroll',update,{passive:true});
   window.addEventListener('resize',update);
   update();
 })();
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js','js-boot');
+  var boot=document.getElementById('boot');
+  function once(el,fn,opts){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.disconnect();fn();}});},opts);
+    io.observe(el);
+  }
+  if(boot){
+    var lines=[].slice.call(boot.querySelectorAll('.ln'));
+    lines.forEach(function(l){var t=l.querySelector('.typed');if(t){t.dataset.full=t.textContent;t.textContent='';}});
+    once(boot,function(){
+      var i=0;
+      (function next(){
+        if(i>=lines.length){ document.documentElement.classList.add('boot-done'); return; }
+        var l=lines[i++]; l.classList.add('on');
+        var t=l.querySelector('.typed');
+        if(t){
+          var full=t.dataset.full,k=0;
+          (function type(){ t.textContent=full.slice(0,++k); if(k<full.length) setTimeout(type,45); else setTimeout(next,260); })();
+        } else setTimeout(next,l.querySelector('.ok')?140:220);
+      })();
+    },{threshold:.4});
+  }
+})();
+/* Fig. 1 — data in, model out. Events are drawn from a falling background plus a peak and
+   accumulate in a histogram (points with error bars); then a fitted curve draws across and a
+   line of code reports the fit. Plays once; click to replay. Illustrative, fixed seed. */
+(function(){
+  var cv=document.getElementById('fit-cv'); if(!cv||!cv.getContext) return;
+  var ctx=cv.getContext('2d'), reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var VW=460, VH=400, W=0, H=0, dpr=1, k=1;
+  var INK='#16181D', MUTED='#5A5E66', RULE='#D9D5CB', ACC='#1E4E9C', GREEN='#2E8B57';
+  var MONO='"IBM Plex Mono", ui-monospace, Menlo, monospace';
+  var X0=58, X1=438, Y0=300, Y1=46, NB=36, N=4200, MU=0.56, SIG=0.055, FS=0.24, TAU=0.45;
+  var samples=[], ymax=1;
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);
+    t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function gauss(r){ var u=0,v=0; while(!u) u=r(); v=r(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); }
+  /* expected counts per bin for the fit curve */
+  function model(x){ var bg=(1-FS)*N*Math.exp(-x/TAU)/(TAU*(1-Math.exp(-1/TAU))),
+    pk=FS*N*Math.exp(-0.5*Math.pow((x-MU)/SIG,2))/(SIG*Math.sqrt(2*Math.PI)); return (bg+pk)/NB; }
+  (function(){ var r=rng(2718);
+    for(var i=0;i<N;i++){ var x;
+      if(r()<FS){ x=MU+SIG*gauss(r); } else { do{ x=-TAU*Math.log(1-r()*(1-Math.exp(-1/TAU))); }while(x>=1); }
+      if(x>=0&&x<1) samples.push(x); }
+    var full=new Array(NB).fill(0); samples.forEach(function(x){ full[Math.floor(x*NB)]++; });
+    ymax=Math.max.apply(null,full)*1.18; })();
+
+  function size(){ var b=cv.getBoundingClientRect(); dpr=Math.min(window.devicePixelRatio||1,2); W=b.width; H=b.height;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); k=W/VW; }
+  function T(v){return v*k;}
+  function px(x){return X0+(X1-X0)*x;} function py(c){return Y0-(Y0-Y1)*c/ymax;}
+  function clamp(t){return t<0?0:t>1?1:t;}
+  function txt(t,x,y,c,sz,al){ ctx.fillStyle=c; ctx.font=(sz*k)+'px '+MONO; ctx.textAlign=al||'left'; ctx.textBaseline='middle'; ctx.fillText(t,T(x),T(y)); }
+
+  function draw(ms){
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    /* axes and light grid */
+    ctx.strokeStyle=RULE; ctx.lineWidth=1;
+    for(var g=1;g<=4;g++){ var gy=Y0-(Y0-Y1)*g/4; ctx.beginPath(); ctx.moveTo(T(X0),T(gy)); ctx.lineTo(T(X1),T(gy)); ctx.stroke(); }
+    ctx.strokeStyle=INK; ctx.lineWidth=1.3*k; ctx.beginPath(); ctx.moveTo(T(X0),T(Y1-6)); ctx.lineTo(T(X0),T(Y0)); ctx.lineTo(T(X1+6),T(Y0)); ctx.stroke();
+    for(var t=0;t<=5;t++){ var tx=X0+(X1-X0)*t/5; ctx.beginPath(); ctx.moveTo(T(tx),T(Y0)); ctx.lineTo(T(tx),T(Y0+5)); ctx.stroke(); }
+    txt('x',X1+2,Y0+20,MUTED,11,'right'); txt('events',X0-8,Y1-18,MUTED,11,'left');
+
+    /* data: events arrive quickly at first, then taper */
+    var fillT=clamp((ms-200)/2300), n=Math.floor(samples.length*(1-Math.pow(1-fillT,2)));
+    var counts=new Array(NB).fill(0); for(var i=0;i<n;i++) counts[Math.floor(samples[i]*NB)]++;
+    ctx.fillStyle='rgba(30,78,156,.07)'; ctx.strokeStyle='rgba(22,24,29,.35)'; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(T(px(0)),T(Y0));
+    for(var bI=0;bI<NB;bI++){ var yb=py(counts[bI]); ctx.lineTo(T(px(bI/NB)),T(yb)); ctx.lineTo(T(px((bI+1)/NB)),T(yb)); }
+    ctx.lineTo(T(px(1)),T(Y0)); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle=INK; ctx.strokeStyle=INK; ctx.lineWidth=1.1*k;
+    for(var bj=0;bj<NB;bj++){ var cN=counts[bj]; if(!cN) continue; var cx=px((bj+0.5)/NB), e=Math.sqrt(cN);
+      ctx.beginPath(); ctx.moveTo(T(cx),T(py(cN-e))); ctx.lineTo(T(cx),T(py(cN+e))); ctx.stroke();
+      ctx.beginPath(); ctx.arc(T(cx),T(py(cN)),2.3*k,0,7); ctx.fill(); }
+    txt('n = '+n.toLocaleString('en-US'),X1,Y1-18,MUTED,11,'right');
+
+    /* fit curve draws left to right once the data are in */
+    var fitT=clamp((ms-2700)/1100);
+    if(fitT>0){ ctx.strokeStyle=ACC; ctx.lineWidth=2.2*k; ctx.beginPath();
+      var steps=160, last=Math.floor(steps*fitT);
+      for(var s2=0;s2<=last;s2++){ var x=s2/steps, yv=py(model(x)); if(s2===0) ctx.moveTo(T(px(x)),T(yv)); else ctx.lineTo(T(px(x)),T(yv)); }
+      ctx.stroke(); }
+    /* legend */
+    ctx.fillStyle=INK; ctx.beginPath(); ctx.arc(T(X1-120),T(Y1+6),2.3*k,0,7); ctx.fill(); txt('data',X1-110,Y1+6,MUTED,11);
+    ctx.strokeStyle=ACC; ctx.lineWidth=2.2*k; ctx.beginPath(); ctx.moveTo(T(X1-66),T(Y1+6)); ctx.lineTo(T(X1-48),T(Y1+6)); ctx.stroke(); txt('fit',X1-42,Y1+6,MUTED,11);
+
+    /* one line of code */
+    var cmd='>>> model.fit(events)', ok='converged ✓';
+    var tc=clamp((ms-2300)/700), shown=cmd.slice(0,Math.floor(cmd.length*tc));
+    txt(shown,X0,352,INK,13);
+    if(ms>3900){ ctx.font=(13*k)+'px '+MONO; var wd=ctx.measureText(cmd).width/k; txt(ok,X0+wd+14,352,GREEN,13); }
+    if((ms<3900&&tc>0)||(ms>=3900&&Math.floor(ms/550)%2===0)){ ctx.font=(13*k)+'px '+MONO;
+      var cw=ctx.measureText(ms>=3900?cmd+'  '+ok:shown).width; ctx.fillStyle=INK; ctx.fillRect(T(X0)+cw+(ms>=3900?T(18):T(3)),T(344),T(7),T(16)); }
+  }
+  var raf=null, t0=null, END=4000;
+  function play(){ if(raf) cancelAnimationFrame(raf); t0=null;
+    raf=requestAnimationFrame(function step(t){ if(t0===null) t0=t; var ms=t-t0; draw(ms); raf=ms<END?requestAnimationFrame(step):null;
+      if(!raf) blink(); }); }
+  var bl=null; function blink(){ clearInterval(bl); var m=END; bl=setInterval(function(){ m+=550; draw(m); },550); }
+  size();
+  if(reduce){ draw(1e6); }
+  else { draw(0); setTimeout(play,500); cv.parentNode.addEventListener('click',function(){ clearInterval(bl); play(); }); }
+  window.addEventListener('resize',function(){ size(); draw(raf?0:1e6); });
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ if(!raf) draw(1e6); });
+})();
+
+/* DsTau kink topology (MSc entry) — animated. Tracks grow in physical order (proton → vertex → Ds, D →
+   decays), labels fade in as each track completes; hover, focus or tap a part to read about it. */
+(function(){
+  var svg=document.getElementById('kink-svg'); if(!svg) return;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var INFO={
+    proton:['400 GeV proton','A proton from the CERN SPS strikes a thin tungsten target in the DsTau emulsion module.'],
+    fan:['Other hadrons','The proton–tungsten interaction produces a spray of ordinary hadrons alongside the charm pair.'],
+    ds:['D\u209b meson','A charmed-strange meson. It flies a few millimetres before decaying; in a few percent of decays (D\u209b \u2192 \u03c4 \u03bd\u03c4) it produces the tau neutrinos DsTau studies.'],
+    tau:['Tau lepton','Produced in the D\u209b decay. Its direction differs from the D\u209b by only a few milliradians, then it decays in turn.'],
+    nut:['Tau neutrino','Escapes unseen. Measuring D\u209b production pins down the \u03bd\u03c4 flux needed for tau-neutrino cross-section measurements.'],
+    x:['\u03c4 decay products','The charged daughter of the tau decay is what the emulsion actually records.'],
+    nubar:['Tau antineutrino','A second neutrino from the tau decay, also invisible to the detector.'],
+    d:['D meson','The partner charm hadron. Finding its decay alongside the D\u209b helps tag the charm pair.'],
+    xp:['D decay products','Charged daughters of the D decay, seen as tracks leaving a second decay vertex.'],
+    kink:['The kink, ~7 mrad','The angle between the D\u209b and the \u03c4. Nuclear emulsion\u2019s sub-micron spatial and few-mrad angular resolution is what makes it measurable.'],
+    scale:['About 5 mm','The whole decay chain happens within roughly five millimetres of the interaction, spanning just a few emulsion films.']
+  };
+  var title=document.getElementById('kink-title'), text=document.getElementById('kink-text');
+  var parts=[].slice.call(svg.querySelectorAll('.part'));
+  function focusOn(k){
+    svg.classList.toggle('has-focus',!!k);
+    parts.forEach(function(g){ g.classList.toggle('is-on',g.getAttribute('data-k')===k); });
+    if(k&&INFO[k]){ title.textContent=INFO[k][0]; text.textContent=INFO[k][1]; }
+    else { title.textContent='Tau-neutrino production'; text.textContent='Hover or tap a track to see what it is.'; }
+  }
+  var pinned=null;
+  parts.forEach(function(g){
+    var k=g.getAttribute('data-k');
+    g.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse'&&!pinned) focusOn(k); });
+    g.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse'&&!pinned) focusOn(null); });
+    g.addEventListener('click',function(){ pinned=pinned===k?null:k; focusOn(pinned); });
+    g.addEventListener('focus',function(){ focusOn(k); });
+    g.addEventListener('blur',function(){ if(!pinned) focusOn(null); });
+    g.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); pinned=pinned===k?null:k; focusOn(pinned||k); } if(e.key==='Escape'){ pinned=null; focusOn(null); } });
+  });
+
+  /* timeline: [part, start ms, duration ms] — tracks grow from their start point */
+  var T=[['proton',0,650],['fan',650,550],['d',650,800],['ds',650,850],['xp',1450,700],
+         ['tau',1500,600],['nut',1500,650],['x',2100,650],['nubar',2100,650]];
+  var LBL={proton:650,fan:0,d:1450,ds:1500,xp:2150,tau:2100,nut:2150,x:2750,nubar:2750,kink:2250,scale:2800};
+  var lines=[].slice.call(svg.querySelectorAll('.trk'));
+  lines.forEach(function(l){ l._x1=+l.getAttribute('x1'); l._y1=+l.getAttribute('y1'); l._x2=+l.getAttribute('data-x2'); l._y2=+l.getAttribute('data-y2'); });
+  function setLine(l,t){ l.style.visibility=t>0?'visible':'hidden'; l.setAttribute('x2',l._x1+(l._x2-l._x1)*t); l.setAttribute('y2',l._y1+(l._y2-l._y1)*t); }
+  function byPart(k){ return lines.filter(function(l){ return l.getAttribute('data-k')===k; }); }
+  function reveal(el,on){ el.classList.toggle('show',on); }
+  function extras(k){ var g=svg.querySelector('.part[data-k="'+k+'"]'); return g?[].slice.call(g.querySelectorAll('.lbl,.kink-arc,.kink-lead,.scale')):[]; }
+  var vtx=svg.querySelector('.vtx');
+
+  function frame(ms){
+    T.forEach(function(e){
+      var ls=byPart(e[0]);
+      /* the Ds track and its dashed extrapolation are sequential */
+      if(e[0]==='ds'){ var t=Math.max(0,Math.min(1,(ms-e[1])/e[2])); setLine(ls[0],t); setLine(ls[1],Math.max(0,Math.min(1,(ms-e[1]-e[2])/600))); return; }
+      var t2=Math.max(0,Math.min(1,(ms-e[1])/e[2])); t2=1-Math.pow(1-t2,2); ls.forEach(function(l){ setLine(l,t2); });
+    });
+    Object.keys(LBL).forEach(function(k){ extras(k).forEach(function(el){ reveal(el,ms>=LBL[k]); }); });
+    reveal(vtx,ms>=640);
+  }
+  var raf=null;
+  function play(){
+    if(raf) cancelAnimationFrame(raf);
+    if(reduce){ frame(1e9); return; }
+    document.documentElement.classList.add('js-kink');
+    var t0=null;
+    raf=requestAnimationFrame(function step(t){ if(t0===null) t0=t; var ms=t-t0; frame(ms); if(ms<3300) raf=requestAnimationFrame(step); else raf=null; });
+  }
+  document.getElementById('kink-replay').addEventListener('click',function(){ pinned=null; focusOn(null); play(); });
+  if(reduce){ frame(1e9); }
+  else if('IntersectionObserver' in window){
+    document.documentElement.classList.add('js-kink'); frame(0);
+    var io=new IntersectionObserver(function(es){ if(es[0].isIntersecting){ io.disconnect(); play(); } },{threshold:.4}); io.observe(svg);
+  } else { frame(1e9); }
+})();
+
+/* Page-long beamline: the Part I particle travels down the left gutter from the top of the page,
+   staying level with the middle of the screen, until it reaches the transition; the Part II particle's
+   track runs up the right gutter from the bottom of the page. Inside the transition band the collider
+   canvas takes over, starting exactly where these tracks end. */
+(function(){
+  var cv=document.getElementById('beamline'), wrap=document.getElementById('shift-wrap');
+  if(!cv||!wrap||!document.documentElement.classList.contains('scrolly')) return;
+  var ctx=cv.getContext('2d'), band=wrap.querySelector('.shift'), dpr=1, W=0, H=0, pend=false;
+  var CODE='0101101001110100101101001011010011101', INK='#16181D', GREEN='#7CD992';
+  window.__gutterX=function(){ return Math.max(10,(document.documentElement.clientWidth-1104)/4); };
+  function size(){ dpr=Math.min(window.devicePixelRatio||1,2); W=document.documentElement.clientWidth; H=window.innerHeight;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); }
+  function draw(){
+    pend=false; ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var gx=window.__gutterX(), r=wrap.getBoundingClientRect(), top=-window.scrollY;
+    var bandTop=r.top, bandBot=r.bottom, pageBot=document.documentElement.scrollHeight-window.scrollY;
+    /* Part I: from the top of the page down to the band (or to mid-screen, whichever comes first) */
+    var head=Math.min(H*0.5,bandTop), y0=Math.max(top,-10);
+    if(head>y0){
+      ctx.save(); ctx.strokeStyle=INK; ctx.globalAlpha=0.55; ctx.lineWidth=1.4; ctx.setLineDash([7,6]);
+      ctx.lineDashOffset=-(y0-top)%13; ctx.beginPath(); ctx.moveTo(gx,y0); ctx.lineTo(gx,head); ctx.stroke(); ctx.restore();
+      if(head<bandTop-0.5){ ctx.fillStyle=INK; ctx.beginPath(); ctx.arc(gx,head,4,0,7); ctx.fill(); }
+    }
+    /* Part II: a column of code from the bottom of the page up to the band */
+    var yb=Math.min(pageBot,H+20), ya=Math.max(bandBot,-20);
+    if(yb>ya){
+      ctx.save(); ctx.font='12px "JetBrains Mono", ui-monospace, Menlo, monospace'; ctx.textAlign='center'; ctx.fillStyle=GREEN;
+      ctx.globalAlpha=W<640?0.4:0.6;
+      var k0=Math.ceil((pageBot-yb)/13);                      /* characters are fixed to the page, counted from the bottom */
+      var ven=document.getElementById('ventures'), vr=ven?ven.getBoundingClientRect():{top:1e9,bottom:-1e9};
+      for(var k=k0, y=pageBot-k*13; y>ya; k++, y-=13){ if(y>vr.top&&y<vr.bottom) continue; ctx.fillText(CODE.charAt(k%CODE.length),W-gx,y); }
+      ctx.restore();
+      /* Part III (ventures): the track turns amber — a thin rising line with sparks and growth arrows */
+      var v0=Math.max(vr.top,ya,-20), v1=Math.min(vr.bottom,yb,H+20);
+      if(v1>v0){
+        ctx.save(); var x=W-gx, al=W<640?0.55:0.8;
+        var g=ctx.createLinearGradient(0,v1,0,v0); g.addColorStop(0,'rgba(230,180,85,0.05)'); g.addColorStop(1,'rgba(230,180,85,'+(0.45*al)+')');
+        ctx.strokeStyle=g; ctx.lineWidth=1.2; ctx.beginPath(); ctx.moveTo(x,v1); ctx.lineTo(x,v0); ctx.stroke();
+        ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillStyle='#E6B455';
+        var step=26, j0=Math.ceil((pageBot-v1)/step);                 /* anchored to the page, like the code column */
+        for(var j=j0, yy=pageBot-j*step; yy>v0; j++, yy-=step){
+          var arrow=j%5===0; ctx.globalAlpha=al*(arrow?1:0.7);
+          ctx.font=(arrow?'bold 15px':'10px')+' "JetBrains Mono", ui-monospace, Menlo, monospace';
+          ctx.fillText(arrow?'↗':(j%2?'◆':'◇'),x,yy); }
+        ctx.restore();
+      }
+    }
+  }
+  function req(){ if(!pend){ pend=true; requestAnimationFrame(draw); } }
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',function(){ size(); req(); });
+  size(); draw();
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(req);
+})();
+
+/* Scroll-driven, reversible head-on collision.
+   A particle from Part I (top) and a code stream from Part II (bottom) meet in the middle.
+   Products spray out; charged tracks curve. Anything below the midline turns into code.
+   Every frame is computed from scroll progress p in [0,1], so scrolling up rewinds it. */
+(function(){
+  var wrap=document.getElementById('shift-wrap'), cv=document.getElementById('collider');
+  if(!wrap||!cv||!cv.getContext) return;
+  var band=cv.parentNode, ctx=cv.getContext('2d');
+  var scrolly=document.documentElement.classList.contains('scrolly');
+  var INK=[22,24,29], GREEN=[124,217,146], AMBER='230,180,85';
+  var FONT='12px "JetBrains Mono", ui-monospace, Menlo, monospace';
+  var SNIPPETS=['import torch','def forward(x):','for e in events:','if pT > 30:','llm.generate()',
+    'git push','fit(X, y)','std::vector<Hit>','#include <TTree.h>','await agent.run()','0110100101','λ → x'];
+  var BEAM_CODE='0101101001110100101101001011010011101';
+  var W,H,dpr,cx,cy,tracks=[],lastP=-1,pending=false;
+  var APPROACH=0.42, HIT=0.44, SPRAY_END=0.92;
+
+  function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);
+    t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  function clamp(x){return x<0?0:x>1?1:x;}
+  function mix(t){t=clamp(t);return 'rgb('+INK.map(function(c,i){return Math.round(c+(GREEN[i]-c)*t);}).join(',')+')';}
+  function zone(y){return (y-cy)/(H*0.17);}               /* <0 Part I side, >1 fully Part II */
+  function ease(t){t=clamp(t);return 1-Math.pow(1-t,3);}
+
+  function build(){
+    dpr=Math.min(window.devicePixelRatio||1,2);
+    W=band.clientWidth; H=band.clientHeight;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr);
+    cx=W/2; cy=H/2;
+    var r=rng(2026), n=W<640?12:20, STEP=3; tracks=[];
+    for(var i=0;i<n;i++){
+      var ang=(i+r()*0.8)/n*Math.PI*2;                     /* spread evenly, with jitter */
+      var p=0.4+r()*r()*1.8, charged=r()<0.8, q=r()<0.5?-1:1;
+      var k=charged?q/(380+950*p):0, max=Math.max(W,H)*(0.5+p*0.4);
+      var x=cx,y=cy,a=ang,len=0,next=8+r()*8,pts=[[x,y]],chars=[],txt=SNIPPETS[Math.floor(r()*SNIPPETS.length)],ci=0;
+      while(len<max && x>-20 && x<W+20 && y>-20 && y<H+20){
+        x+=Math.cos(a)*STEP; y+=Math.sin(a)*STEP; a+=k*STEP; len+=STEP; next-=STEP;
+        pts.push([x,y]);
+        if(zone(y)>=0.55 && next<=0){ var ch=txt.charAt(ci++%txt.length); chars.push([pts.length-1,x,y,ch===' '?'·':ch]); next=11; }
+      }
+      tracks.push({pts:pts,chars:chars,neutral:!charged,alpha:0.6+r()*0.4});
+    }
+  }
+
+  function render(p){
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    var a=clamp(p/APPROACH);                                 /* linear: continues the page-long track at scroll speed */
+    var beamAlpha=p<HIT?1:0.45, gx=window.__gutterX?window.__gutterX():Math.max(10,(W-1104)/4);
+    /* Part I particle: arrives down the left gutter (drawn by the page overlay) and bends into the vertex */
+    var A0=[gx,0],A1=[gx,cy*0.72],A2=[cx,cy];
+    /* Part II particle: arrives up the right gutter and bends into the vertex */
+    var B0=[W-gx,H],B1=[W-gx,H-(H-cy)*0.72],B2=[cx,cy];
+    function bez(P0,P1,P2,t){ var u=1-t; return [u*u*P0[0]+2*u*t*P1[0]+t*t*P2[0], u*u*P0[1]+2*u*t*P1[1]+t*t*P2[1]]; }
+
+    ctx.save(); ctx.globalAlpha=beamAlpha; ctx.strokeStyle=mix(0); ctx.lineWidth=1.6; ctx.setLineDash([7,6]);
+    ctx.beginPath(); ctx.moveTo(A0[0],A0[1]);
+    for(var s1=1;s1<=60;s1++){ var q=bez(A0,A1,A2,a*s1/60); ctx.lineTo(q[0],q[1]); }
+    ctx.stroke(); ctx.restore();
+
+    ctx.save(); ctx.font=FONT; ctx.textAlign='center'; ctx.fillStyle=mix(1);
+    var prev=B0, dist=0, next=6, j2=0;
+    for(var s2=1;s2<=240;s2++){
+      var t2=a*s2/240, q2=bez(B0,B1,B2,t2); dist+=Math.hypot(q2[0]-prev[0],q2[1]-prev[1]); prev=q2;
+      if(dist>=next){ ctx.globalAlpha=beamAlpha*(0.45+0.55*t2); ctx.fillText(BEAM_CODE.charAt(j2++%BEAM_CODE.length),q2[0],q2[1]+4); next+=13; }
+    }
+    ctx.restore();
+
+    if(p<HIT&&a>0){                                           /* heads of the two incoming particles */
+      var hA=bez(A0,A1,A2,a), hB=bez(B0,B1,B2,a);
+      ctx.fillStyle=mix(0); ctx.beginPath(); ctx.arc(hA[0],hA[1],4,0,7); ctx.fill();
+      ctx.fillStyle=mix(1); ctx.fillRect(hB[0]-4,hB[1]-8,8,12);
+    }
+
+    /* collision marker: a single thin ring expands from the vertex and fades (no flash) */
+    var rk=(p-HIT)/0.09;
+    if(rk>0&&rk<1){ ctx.save(); ctx.strokeStyle='rgba('+AMBER+','+(0.9*(1-rk))+')'; ctx.lineWidth=1.3;
+      ctx.beginPath(); ctx.arc(cx,cy,6+84*ease(rk),0,7); ctx.stroke(); ctx.restore(); }
+
+    /* products */
+    var f=ease((p-HIT)/(SPRAY_END-HIT));
+    if(f>0){
+      ctx.save(); ctx.font=FONT; ctx.lineCap='round';
+      for(var i=0;i<tracks.length;i++){
+        var t=tracks[i], m=Math.max(1,Math.floor(f*(t.pts.length-1)));
+        ctx.setLineDash(t.neutral?[3,4]:[]); ctx.lineWidth=t.neutral?1:1.4;
+        for(var s2=1;s2<=m;s2++){
+          var P0=t.pts[s2-1],P1=t.pts[s2],z=zone(P1[1]);
+          if(z>=1) continue;                                 /* below: drawn as code instead */
+          ctx.globalAlpha=t.alpha; ctx.strokeStyle=mix(z);
+          ctx.beginPath(); ctx.moveTo(P0[0],P0[1]); ctx.lineTo(P1[0],P1[1]); ctx.stroke();
+        }
+        ctx.fillStyle=mix(1);
+        for(var c=0;c<t.chars.length && t.chars[c][0]<=m;c++){
+          var ch=t.chars[c]; ctx.globalAlpha=t.alpha*clamp((zone(ch[2])-0.55)*2.2);
+          ctx.fillText(ch[3],ch[1]-3.5,ch[2]+4);
+        }
+      }
+      ctx.restore();
+      ctx.fillStyle='rgb('+AMBER+')'; ctx.beginPath(); ctx.arc(cx,cy,4.5,0,7); ctx.fill();   /* vertex */
+    }
+  }
+
+  function progress(){
+    if(!scrolly) return 1;
+    var r=wrap.getBoundingClientRect(), vh=window.innerHeight, total=wrap.offsetHeight-band.offsetHeight;
+    return clamp((vh*0.5-r.top)/(total+vh*0.5));            /* starts as the band enters, ends as it unpins */
+  }
+  function tick(){ pending=false; var p=progress(); if(Math.abs(p-lastP)<0.0005) return; lastP=p; render(p); }
+  function onScroll(){ if(!pending){ pending=true; requestAnimationFrame(tick); } }
+
+  window.__shift={progress:progress,HIT:HIT};
+  if(window.__updateHeader) window.__updateHeader();
+  function init(){ build(); lastP=-1; tick(); }
+  var fontReady=(document.fonts&&document.fonts.load)?document.fonts.load(FONT).catch(function(){}):Promise.resolve();
+  init();                                                    /* draw immediately, redraw once the font is in */
+  Promise.race([fontReady,new Promise(function(r){setTimeout(r,1500);})]).then(init);
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  var lastW=0,lastH=0;
+  window.addEventListener('resize',function(){
+    if(band.clientWidth===lastW && Math.abs(band.clientHeight-lastH)<80) return;   /* ignore mobile URL-bar jitter */
+    lastW=band.clientWidth; lastH=band.clientHeight; init();
+  });
+})();
+/* CV previews. Each link shows a pre-rendered image of page 1 if one exists (assets/cv-*.jpg).
+   If it doesn't (e.g. the short CV), the first hover renders page 1 of the PDF itself with PDF.js,
+   loaded from a CDN only at that moment. If the PDF can't be loaded either, no popup is shown. */
+(function(){
+  var PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@5.6.205/legacy/build/pdf.min.mjs',
+      WORKER='https://cdn.jsdelivr.net/npm/pdfjs-dist@5.6.205/legacy/build/pdf.worker.min.mjs', lib=null;
+  function loadLib(){ if(!lib) lib=import(PDFJS).then(function(m){ m.GlobalWorkerOptions.workerSrc=WORKER; return m; }); return lib; }
+  [].slice.call(document.querySelectorAll('.cv-item')).forEach(function(item){
+    var img=item.querySelector('.cv-pop img'), link=item.querySelector('.cv-a'), cap=item.querySelector('.cv-cap'), state='img';
+    function fallback(){ if(state!=='img') return; state='pdf-pending'; img.style.display='none'; item.classList.add('cv-loading'); }
+    if(img.complete&&img.naturalWidth===0) fallback(); img.addEventListener('error',fallback);
+    function render(){
+      if(state!=='pdf-pending') return; state='pdf-loading';
+      loadLib().then(function(pdfjs){ return pdfjs.getDocument(link.getAttribute('href')).promise; })
+      .then(function(doc){ return doc.getPage(1).then(function(page){
+          var vp1=page.getViewport({scale:1}), scale=520/vp1.width, vp=page.getViewport({scale:scale});
+          var cv=document.createElement('canvas'); cv.width=Math.round(vp.width); cv.height=Math.round(vp.height);
+          cv.style.cssText='display:block;width:100%;height:auto;border:1px solid var(--rule)';
+          img.parentNode.insertBefore(cv,img);
+          if(cap){ var kind=/short/i.test(link.getAttribute('href'))?'Short CV':'CV'; cap.textContent=kind+' · '+doc.numPages+(doc.numPages===1?' page':' pages'); }
+          return page.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise; }); })
+      .then(function(){ state='pdf'; item.classList.remove('cv-loading'); })
+      .catch(function(){ state='none'; item.classList.remove('cv-loading'); item.classList.add('no-preview'); });
+    }
+    item.addEventListener('mouseenter',render); link.addEventListener('focus',render);
+  });
+})();
+
+/* Part II — interactive terminal: after the boot lines, a real prompt that answers a few commands. */
+(function(){
+  var form=document.getElementById('term-form'), inp=document.getElementById('term-in'), out=document.getElementById('term-out');
+  if(!form||!inp||!out) return;
+  var PROJECTS=['erp-assistant','llm-agents','whisper-tr','llm-data','vision-tracking','games'], NEXT=['prompt-to-game','adaptive-tutor'], hist=[], hi=0;
+  function line(cls,parts){ var d=document.createElement('span'); d.className='ln'+(cls?' '+cls:'');
+    (Array.isArray(parts)?parts:[parts]).forEach(function(p){ if(typeof p==='string') d.appendChild(document.createTextNode(p));
+      else { var a=document.createElement('a'); a.href=p.href; a.textContent=p.text; if(p.ext){ a.target='_blank'; a.rel='noopener'; } d.appendChild(a); } });
+    out.appendChild(d); while(out.childNodes.length>40) out.removeChild(out.firstChild); }
+  function echo(cmd){ var d=document.createElement('span'); d.className='ln'; var p=document.createElement('span'); p.className='prompt'; p.textContent='emin@phyxilo:~/engineering';
+    d.appendChild(p); d.appendChild(document.createTextNode(cmd)); out.appendChild(d); }
+  function go(id,flash){ var el=document.getElementById(id); if(!el) return false;
+    var panel=el.closest('[role="tabpanel"]'); if(panel&&panel.hidden){ var tb=document.getElementById(panel.getAttribute('aria-labelledby')); if(tb) tb.click(); }
+    el.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+    if(flash){ el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); },1600); } return true; }
+  var C={
+    help:function(){ line('t-dim','commands:'); [
+      ['whoami','who is this'],['ls','list projects'],['ventures','Part III: products open to investment'],['open <project>','jump to a project, e.g. open whisper-tr'],
+      ['cat experience','roles, newest first'],['cat stack','tools I use'],['repos','public GitHub repositories'],
+      ['contact','how to reach me'],['cd ~/academic','back to Part I'],['clear','clear the screen']
+    ].forEach(function(r){ line('',['  '+(r[0]+'                ').slice(0,16)+r[1]]); }); },
+    whoami:function(){ line('t-dim','emin yuksel — PhD candidate in physics (METU) · DsTau/NA65 at CERN · machine-learning engineer · independent AI advisor'); },
+    ls:function(){ line('',PROJECTS.map(function(p){return p+'/';}).join('  ')+'  ventures/'); },
+    open:function(a){ if(!a){ line('t-dim','usage: open <project>   (try: ls)'); return; }
+      var m=PROJECTS.concat(NEXT).filter(function(p){ return p.indexOf(a.replace(/\/$/,''))===0; });
+      if(m.length===1){ go('p-'+m[0],true); line('t-dim','→ '+m[0]); } else if(m.length>1) line('t-dim','ambiguous: '+m.join('  ')); else line('t-dim','no such project: '+a); },
+    cat:function(a){ if(a==='experience'){ line('',['[2026-07 → now]  Independent AI Advisor']); line('',['[2024-05 → 2025-11]  ML & Data Engineer @ HyperbeeAI']); go('eng-experience'); }
+      else if(a==='stack'){ go('eng-stack'); line('t-dim','→ stack.toml'); } else line('t-dim','cat: '+(a||'')+': no such file (try: cat experience, cat stack)'); },
+    repos:function(){ go('eng-repos'); line('',['→ ',{href:'https://github.com/Phyxilo',text:'github.com/Phyxilo',ext:true}]); },
+    contact:function(){ line('',['email   ',{href:'mailto:eyuksel@cern.ch',text:'eyuksel@cern.ch'}]);
+      line('',['email   ',{href:'mailto:eminyuksel97@gmail.com',text:'eminyuksel97@gmail.com'}]);
+      line('',['phone   ',{href:'tel:+905436651154',text:'+90 543 665 11 54'}]);
+      line('',['github  ',{href:'https://github.com/Phyxilo',text:'github.com/Phyxilo',ext:true}]);
+      line('',['linkedin ',{href:'https://www.linkedin.com/in/eminyuksel/',text:'in/eminyuksel',ext:true}]);
+      line('',['rgate   ',{href:'https://www.researchgate.net/profile/Emin-Yueksel',text:'researchgate.net/profile/Emin-Yueksel',ext:true}]); },
+    cd:function(a){ if(/academic|\.\.|~$|^\/?$/.test(a||'')){ go('academic'); line('t-dim','→ Part I'); } else if(/project/.test(a||'')) go('eng-projects'); else line('t-dim','cd: '+a+': no such directory'); },
+    clear:function(){ out.innerHTML=''; },
+    pwd:function(){ line('','/home/emin/engineering'); },
+    date:function(){ line('',new Date().toString()); },
+    echo:function(a){ line('',a||''); },
+    sudo:function(){ line('t-dim','permission denied.'); },
+    exit:function(){ line('t-dim','to return to Part I, use: cd ~/academic'); }
+  };
+  C.ls.alias=true; C['ls projects']=C.ls;
+  form.addEventListener('submit',function(e){ e.preventDefault(); var raw=inp.value.trim(); inp.value=''; if(!raw) return;
+    hist.push(raw); hi=hist.length; echo(raw);
+    var parts=raw.split(/\s+/), cmd=parts[0].toLowerCase(), arg=parts.slice(1).join(' ');
+    if((cmd==='ls'&&/next|ventures|upcoming/.test(arg))||cmd==='ventures'){ line('',NEXT.map(function(p){return p+'/';}).join('  ')+'   (open to investment)'); go('ventures'); }
+    else if(cmd==='ls') C.ls(); else if(C[cmd]) C[cmd](arg); else line('t-dim','command not found: '+cmd+' — try help'); });
+  inp.addEventListener('keydown',function(e){
+    if(e.key==='ArrowUp'&&hi>0){ hi--; inp.value=hist[hi]; e.preventDefault(); }
+    if(e.key==='ArrowDown'){ hi=Math.min(hist.length,hi+1); inp.value=hist[hi]||''; e.preventDefault(); } });
+  document.querySelector('.term').addEventListener('click',function(e){ if(e.target.tagName!=='A') inp.focus({preventScroll:true}); });
+})();
+
+/* Part II — live project demos. Each starts when its card is on screen and stops when it leaves.
+   All content is illustrative. Reduced motion: a static, finished frame. */
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G='#7CD992', A='#E6B455', B='#79B8FF', T='#D6DBE1', DIM='#9AA3AD', FAINT='#6B747E';
+  function el(tag,cls,txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+  function canvasIn(host){ var c=el('canvas'); host.appendChild(c); var ctx=c.getContext('2d'), o={c:c,ctx:ctx,W:0,H:0};
+    o.fit=function(){ var r=host.getBoundingClientRect(), d=Math.min(window.devicePixelRatio||1,2); o.W=r.width; o.H=r.height; c.width=Math.round(o.W*d); c.height=Math.round(o.H*d); ctx.setTransform(d,0,0,d,0,0); };
+    o.fit(); return o; }
+
+  /* scripted text demos: lines appear one by one; user/bot lines are typed */
+  function scripted(host,script,loopPause){
+    var box=el('div','dl'); host.appendChild(box); var timer=null, i=0, on=false;
+    function clearAll(){ box.innerHTML=''; }
+    function step(){ if(!on) return;
+      if(i>=script.length){ timer=setTimeout(function(){ clearAll(); i=0; step(); },loopPause||2200); return; }
+      var s=script[i++], d=el('div',s[0]); box.appendChild(d);
+      var trim=function(){ while(box.firstChild&&box.firstChild!==d&&box.firstChild.offsetTop<0) box.removeChild(box.firstChild); }; trim();
+      var txt=s[1], typed=(s[0]==='u'||s[0]==='b'), k=0;
+      if(!typed){ d.textContent=txt; timer=setTimeout(step,s[2]||520); return; }
+      (function t(){ if(!on) return; d.textContent=txt.slice(0,++k); trim(); if(k<txt.length) timer=setTimeout(t,22); else timer=setTimeout(step,s[2]||650); })();
+    }
+    return { start:function(){ if(on) return; on=true; step(); }, stop:function(){ on=false; clearTimeout(timer); },
+             still:function(){ clearAll(); script.slice(-6).forEach(function(s){ box.appendChild(el('div',s[0],s[1])); }); } };
+  }
+
+  var MAKE={
+    gamegen:function(h){
+      var box=el('div','dl'); h.appendChild(box); var timer=null, on=false;
+      var PROMPTS=['a cozy puzzle game about a lighthouse keeper','a co-op space salvage roguelite','a hand-drawn platformer set in Ankara'], ENG=['Godot','Unity','Unreal'], r=0;
+      var STEPS=['GDD.md','art · 3D models · animation','build --engine '];
+      function trim(){ while(box.firstChild&&box.firstChild.offsetTop<0) box.removeChild(box.firstChild); }
+      function row(label){ var d=el('div'); d.appendChild(el('span','dim','▸ '+label+' ')); var bar=el('span','bar'); bar.style.width='48px'; var fill=el('i'); fill.style.width='0'; bar.appendChild(fill); d.appendChild(bar);
+        var ok=el('span','ok',''); d.appendChild(ok); box.appendChild(d); trim(); return {fill:fill,ok:ok}; }
+      function run(){ if(!on) return; box.innerHTML=''; var p=PROMPTS[r%3], e=ENG[r%3]; r++;
+        var d=el('div','pr'); box.appendChild(d); var k=0;
+        (function type(){ if(!on) return; d.textContent='prompt: "'+p.slice(0,++k)+'"'; if(k<p.length) timer=setTimeout(type,22); else timer=setTimeout(function(){ steps(0,e); },350); })(); }
+      function steps(i,e){ if(!on) return;
+        if(i>=STEPS.length){ box.appendChild(el('div','ok','✓ playable build ready ('+e+')')); trim(); timer=setTimeout(run,2800); return; }
+        var rw=row(STEPS[i]+(i===2?e.toLowerCase():'')); setTimeout(function(){ rw.fill.style.width='100%'; },30);
+        timer=setTimeout(function(){ rw.ok.textContent=' ✓'; steps(i+1,e); },i===1?1100:700); }
+      return { start:function(){ if(on) return; on=true; run(); }, stop:function(){ on=false; clearTimeout(timer); },
+               still:function(){ box.appendChild(el('div','pr','prompt: "'+PROMPTS[0]+'"')); STEPS.forEach(function(s2,i){ var rw=row(s2+(i===2?'godot':'')); rw.fill.style.width='100%'; rw.ok.textContent=' ✓'; });
+                 box.appendChild(el('div','ok','✓ playable build ready (Godot)')); trim(); } }; },
+    tutor:function(h){
+      var wrap=el('div','dl'); h.appendChild(wrap); var timer=null, on=false;
+      var START=[0.51,0.71,0.58,0.83], TOP=[['Kesirler'],['Oran-orantı'],['Denklemler'],['Geometri']], rows=[], status=null;
+      var BANK={'Kesirler':[['3/4 + 2/3 = ?','17/12'],['5/6 − 1/4 = ?','7/12']],'Oran-orantı':[['3 kalem 12 TL, 5 kalem kaç TL?','20 TL']],
+                'Denklemler':[['2x + 5 = 17 ise x = ?','6'],['3x − 4 = 11 ise x = ?','5']],'Geometri':[['Çevresi 24 cm kare, alanı?','36 cm²']]}, used={};
+      function reset(){ TOP.forEach(function(t,i){ t[1]=START[i]; }); }
+      function build(){ wrap.innerHTML=''; rows=[];
+        TOP.forEach(function(t){ var d=el('div'); var nm=el('span','dim',t[0]); nm.style.cssText='display:inline-block;width:8.2em'; d.appendChild(nm); var bar=el('span','bar'); bar.style.width='80px';
+          var f=el('i'); bar.appendChild(f); var pc=el('span','dim'); d.appendChild(bar); d.appendChild(pc); wrap.appendChild(d); rows.push({f:f,pc:pc}); });
+        status=el('div','tl',''); wrap.appendChild(status); paint(); }
+      function paint(){ TOP.forEach(function(t,i){ rows[i].f.style.width=Math.round(t[1]*100)+'%'; rows[i].f.style.background=t[1]<0.6?'#E6B455':'#7CD992'; rows[i].pc.textContent=' '+Math.round(t[1]*100)+'%'; }); }
+      function weakest(){ var w=0; TOP.forEach(function(t,i){ if(t[1]<TOP[w][1]) w=i; }); return w; }
+      function cycle(){ if(!on) return;
+        var ti=weakest(), topic=TOP[ti][0], bank=BANK[topic], q=bank[(used[topic]=(used[topic]||0)+1)%bank.length];
+        status.className='tl'; status.textContent='→ weakest: '+topic;
+        timer=setTimeout(function(){ if(!on) return; status.className='pr'; status.textContent='Soru: '+q[0];
+          timer=setTimeout(function(){ if(!on) return; status.className='ok'; status.textContent='✓ doğru: '+q[1]+' · mastery ↑';
+            TOP[ti][1]=Math.min(0.95,TOP[ti][1]+0.12); paint();
+            timer=setTimeout(function(){ if(TOP.every(function(t){return t[1]>0.9;})) { reset(); paint(); } cycle(); },2000); },1600); },1100); }
+      reset();
+      return { start:function(){ if(on) return; on=true; build(); cycle(); }, stop:function(){ on=false; clearTimeout(timer); },
+               still:function(){ build(); status.className='pr'; status.textContent='Soru: 3/4 + 2/3 = ?'; } }; },
+    erp:function(h){ return scripted(h,[
+      ['u','How many A-102 valves are in the Ankara warehouse?'],['tl','→ erp.stock(item="A-102", site="ANK")'],['b','412 in stock, 60 reserved for open orders.',1400],
+      ['u','Draft a reorder for anything below minimum.'],['tl','→ erp.query(stock < min_level)  3 items'],['tl','→ erp.draft_po(items=3)'],['b','Drafted a purchase order for 3 items, ready for approval.',1800]]); },
+    agent:function(h){ return scripted(h,[
+      ['dim','goal: summarise this week\'s support tickets'],['tl','plan → 3 steps',700],
+      ['dim','▸ fetch_tickets(since="7d") ……… ✓'],['dim','▸ cluster(tickets, k=5) ………… ✓'],['dim','▸ write_report(clusters) ……… ✓'],
+      ['ok','✓ done · report.md written in 3 steps',2000]],1600); },
+    data:function(h){
+      var Q=[['Define overfitting.','en'],['Siparişim nerede?','tr'],['Summarise this invoice.','en'],['Faturayı gönder.','tr'],['What is a Kalman filter?','en'],['Toplantı ne zaman?','tr'],['Explain dropout.','en'],['Kargo ne zaman gelir?','tr']];
+      var box=el('div','dl'), cnt=el('div'); cnt.style.cssText='position:absolute;top:8px;right:10px;color:'+DIM+';font-size:11px;z-index:1';
+      h.appendChild(cnt); h.appendChild(box); var n=1180, timer=null, on=false, k=0;
+      function add(){ var qq=Q[k++%Q.length], q=qq[0], lang=qq[1];
+        var d=el('div'); d.innerHTML=''; var s1=el('span','dim','{"q": '), s2=el('span','u'), s3=el('span','dim',', "lang": '), s4=el('span','ok','"'+lang+'"'), s5=el('span','dim','}');
+        s2.style.color=T; s2.textContent='"'+q+'"'; s2.className=''; [s1,s2,s3,s4,s5].forEach(function(x){ d.appendChild(x); });
+        box.appendChild(d); var fs=parseFloat(box.style.fontSize)||12, keep=Math.max(3,Math.floor((box.clientHeight+3)/(fs*1.55+3)));
+        while(box.children.length>keep) box.removeChild(box.firstChild); n+=1+Math.floor(Math.random()*3); cnt.textContent='samples '+n.toLocaleString('en-US'); }
+      function fit(){ var w=h.clientWidth-24; box.style.fontSize=Math.max(9,Math.min(12,w/(47*0.6)))+'px'; }   /* longest sample ≈ 47 chars */
+      window.addEventListener('resize',fit); fit();
+      return { start:function(){ if(on) return; on=true; (function t(){ if(!on) return; add(); timer=setTimeout(t,420); })(); },
+               stop:function(){ on=false; clearTimeout(timer); }, still:function(){ for(var i=0;i<6;i++) add(); } }; },
+    asr:function(h){
+      var cv=canvasIn(h), txt=el('div'); txt.style.cssText='position:absolute;left:12px;right:12px;bottom:22px;color:'+T+';white-space:nowrap;overflow:hidden;text-overflow:ellipsis';
+      h.appendChild(txt); var lab=el('div'); lab.style.cssText='position:absolute;top:8px;left:12px;color:'+FAINT+';font-size:11px'; lab.textContent='whisper-tr · audio → text'; h.appendChild(lab);
+      var SENT=['Merhaba, toplantı saat üçte başlıyor.','Raporu yarın sabaha kadar gönderebilir misin?','Sipariş durumunu kontrol ediyorum.'], si=0, on=false, raf=null, t0=0;
+      function frame(t){ if(!on) return; if(!t0) t0=t; var e=(t-t0)/1000, x=cv.ctx, W=cv.W, H=cv.H, s=SENT[si], words=s.split(' '), dur=words.length*0.38+1.2;
+        x.clearRect(0,0,W,H); var n=Math.floor(W/6), mid=H*0.42, speaking=e<dur-1.0;
+        for(var i=0;i<n;i++){ var ph=i*0.35+e*9, env=speaking?(0.35+0.65*Math.abs(Math.sin(i*0.18+e*2.3))):0.06,
+          a=(Math.sin(ph)*0.5+Math.sin(ph*2.7+1.3)*0.35+Math.sin(ph*5.1)*0.15)*env; var hh=Math.max(1.5,Math.abs(a)*H*0.28);
+          x.fillStyle=i/n<0.85?'rgba(124,217,146,'+(0.35+0.5*Math.abs(a))+')':'rgba(124,217,146,.15)'; x.fillRect(i*6+2,mid-hh,3,hh*2); }
+        var shown=Math.min(words.length,Math.floor(e/0.38)); txt.textContent=words.slice(0,shown).join(' ');
+        if(e>dur+0.9){ si=(si+1)%SENT.length; t0=t; }
+        raf=requestAnimationFrame(frame); }
+      return { start:function(){ if(on) return; on=true; cv.fit(); t0=0; raf=requestAnimationFrame(frame); }, stop:function(){ on=false; cancelAnimationFrame(raf); },
+               still:function(){ cv.fit(); txt.textContent=SENT[0]; var x=cv.ctx; for(var i=0;i<cv.W/6;i++){ var hh=3+Math.abs(Math.sin(i*0.4))*cv.H*0.18; x.fillStyle='rgba(124,217,146,.5)'; x.fillRect(i*6+2,cv.H*0.42-hh,3,hh*2); } } }; },
+    track:function(h){
+      var cv=canvasIn(h), COL=[G,A,B,'#E37D7D'], ppl=[], on=false, raf=null, last=0;
+      for(var i=0;i<4;i++) ppl.push({x:Math.random(),y:0.45+i*0.12,v:(0.035+Math.random()*0.03)*(i%2?-1:1),id:i+1,s:0.8+i*0.12,ph:Math.random()*6,bx:0,by:0,bw:0,bh:0,conf:0.9+Math.random()*0.09});
+      function draw(dt){ var x=cv.ctx, W=cv.W, H=cv.H; x.clearRect(0,0,W,H);
+        x.strokeStyle='rgba(154,163,173,.12)'; x.lineWidth=1; for(var g=0;g<8;g++){ var gy=H*0.35+g*g*2.2; x.beginPath(); x.moveTo(0,gy); x.lineTo(W,gy); x.stroke(); }
+        ppl.sort(function(a,b){return a.y-b.y;}).forEach(function(p){ p.x+=p.v*dt; if(p.x>1.1) p.x=-0.1; if(p.x<-0.1) p.x=1.1; p.ph+=dt*7;
+          var sc=p.s*H*0.0055, cx=p.x*W, fy=p.y*H+18, bob=Math.abs(Math.sin(p.ph))*1.5;
+          x.fillStyle='rgba(214,219,225,.55)'; x.beginPath(); x.arc(cx,fy-44*sc-bob,5.5*sc,0,7); x.fill();
+          x.fillRect(cx-5*sc,fy-38*sc-bob,10*sc,20*sc);
+          x.strokeStyle='rgba(214,219,225,.55)'; x.lineWidth=3*sc; x.beginPath();
+          x.moveTo(cx-2*sc,fy-18*sc); x.lineTo(cx-2*sc+Math.sin(p.ph)*5*sc,fy); x.moveTo(cx+2*sc,fy-18*sc); x.lineTo(cx+2*sc-Math.sin(p.ph)*5*sc,fy); x.stroke();
+          var tx=cx-9*sc, ty=fy-52*sc, tw=18*sc, th=54*sc, k=Math.min(1,dt*10);                       /* the tracker follows with a little lag */
+          if(!p.bw){ p.bx=tx; p.by=ty; p.bw=tw; p.bh=th; } p.bx+=(tx-p.bx)*k; p.by+=(ty-p.by)*k; p.bw+=(tw-p.bw)*k; p.bh+=(th-p.bh)*k;
+          var c=COL[(p.id-1)%4]; x.strokeStyle=c; x.lineWidth=1.3; x.strokeRect(p.bx,p.by,p.bw,p.bh);
+          x.fillStyle=c; x.font='10px "JetBrains Mono", monospace'; x.fillText('id '+p.id+' · '+p.conf.toFixed(2),p.bx,p.by-4); }); }
+      function frame(t){ if(!on) return; var dt=last?Math.min(0.05,(t-last)/1000):0; last=t; draw(dt); raf=requestAnimationFrame(frame); }
+      return { start:function(){ if(on) return; on=true; cv.fit(); last=0; raf=requestAnimationFrame(frame); }, stop:function(){ on=false; cancelAnimationFrame(raf); }, still:function(){ cv.fit(); draw(0); } }; },
+    physics:function(h){
+      var cv=canvasIn(h), balls=[], on=false, raf=null, last=0, touched=false, spawnT=0, COL=[G,A,B];
+      function spawn(x){ balls.push({x:x,y:-8,vx:(Math.random()-0.5)*60,vy:0,r:6+Math.random()*7,c:COL[balls.length%3]}); if(balls.length>28) balls.shift(); }
+      function step(dt){ var W=cv.W,H=cv.H-4;
+        balls.forEach(function(b){ b.vy+=900*dt; b.x+=b.vx*dt; b.y+=b.vy*dt;
+          if(b.y+b.r>H){ b.y=H-b.r; b.vy*=-0.62; b.vx*=0.985; } if(b.x-b.r<0){ b.x=b.r; b.vx*=-0.8; } if(b.x+b.r>W){ b.x=W-b.r; b.vx*=-0.8; } });
+        for(var i=0;i<balls.length;i++) for(var j=i+1;j<balls.length;j++){ var a=balls[i],b=balls[j], dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy), m=a.r+b.r;
+          if(d>0&&d<m){ var nx=dx/d, ny=dy/d, o=(m-d)/2; a.x-=nx*o; a.y-=ny*o; b.x+=nx*o; b.y+=ny*o;
+            var rv=(b.vx-a.vx)*nx+(b.vy-a.vy)*ny; if(rv<0){ var imp=-(1+0.7)*rv/2; a.vx-=imp*nx; a.vy-=imp*ny; b.vx+=imp*nx; b.vy+=imp*ny; } } } }
+      function draw(){ var x=cv.ctx; x.clearRect(0,0,cv.W,cv.H); x.fillStyle='rgba(154,163,173,.25)'; x.fillRect(0,cv.H-4,cv.W,1);
+        balls.forEach(function(b){ x.fillStyle=b.c; x.globalAlpha=0.85; x.beginPath(); x.arc(b.x,b.y,b.r,0,7); x.fill(); }); x.globalAlpha=1; }
+      function frame(t){ if(!on) return; var dt=last?Math.min(0.033,(t-last)/1000):0; last=t;
+        spawnT+=dt; if(!touched&&spawnT>0.9&&balls.length<10){ spawnT=0; spawn(cv.W*(0.2+Math.random()*0.6)); }
+        step(dt/2); step(dt/2); draw(); raf=requestAnimationFrame(frame); }
+      h.addEventListener('pointerdown',function(e){ var r=h.getBoundingClientRect(); touched=true; spawn(e.clientX-r.left); if(!on){ draw(); } });
+      return { start:function(){ if(on) return; on=true; cv.fit(); last=0; raf=requestAnimationFrame(frame); }, stop:function(){ on=false; cancelAnimationFrame(raf); },
+               still:function(){ cv.fit(); for(var i=0;i<7;i++) balls.push({x:cv.W*(0.15+i*0.11),y:cv.H-12-(i%2)*14,vx:0,vy:0,r:7+(i%3)*2,c:COL[i%3]}); draw(); } }; }
+  };
+
+  [].slice.call(document.querySelectorAll('.demo[data-demo]')).forEach(function(host){
+    var mk=MAKE[host.getAttribute('data-demo')]; if(!mk) return; var d=mk(host);
+    if(reduce||!('IntersectionObserver' in window)){ d.still(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) d.start(); else d.stop(); }); },{threshold:0.25}).observe(host);
+  });
+})();
+
+/* Star-mine slider: cross-fades between four collimator openings and shows the measured values. */
+(function(){
+  var range=document.getElementById('star-range'), out=document.getElementById('star-out');
+  var imgs=[].slice.call(document.querySelectorAll('#star-viewer .star-frames img'));
+  if(!range||imgs.length!==4) return;
+  var STAGES=[
+    {name:'As built (measured)',short:'as built',fov:17,m5:'0.410'},
+    {name:'Collimator 2× open',short:'2× open',fov:36,m5:'0.350'},
+    {name:'Collimator 3.5× open',short:'3.5× open',fov:60,m5:'0.300'},
+    {name:'Collimator 5× open',short:'5× open',fov:84,m5:'0.249'}];
+  var nm=document.getElementById('star-name'), fov=document.getElementById('star-fov'), m5=document.getElementById('star-m5');
+  function show(v){
+    var lo=Math.min(3,Math.floor(v)), f=v-lo;
+    imgs.forEach(function(im,i){ var n=i+1; im.classList.remove('is-top');
+      im.style.opacity=n===lo?1:(n===lo+1?f:0); im.style.zIndex=n===lo+1?2:(n===lo?1:0); });
+    var st=STAGES[Math.round(v)-1];
+    out.textContent=st.short; nm.textContent=st.name; fov.textContent=st.fov+' mm'; m5.textContent=st.m5;
+    range.setAttribute('aria-valuetext',st.name+': field of view '+st.fov+' millimetres, star contrast '+st.m5);
+  }
+  range.addEventListener('input',function(){ show(parseFloat(range.value)); });
+  range.addEventListener('change',function(){ var v=Math.round(parseFloat(range.value)); range.value=v; show(v); });
+  show(parseFloat(range.value));
+})();
+
+/* Geant4 gallery: thumbnails swap the main view and the caption. */
+(function(){
+  var main=document.getElementById('g4-img'), panel=document.getElementById('panel-ray'), cap=document.getElementById('gamma-cap');
+  var btns=[].slice.call(document.querySelectorAll('.g4-thumbs button')); if(!main||!btns.length) return;
+  btns.forEach(function(bt){ bt.addEventListener('click',function(){
+    btns.forEach(function(x){ x.setAttribute('aria-pressed',x===bt?'true':'false'); });
+    main.src=bt.dataset.src; main.width=+bt.dataset.w; main.height=+bt.dataset.h; main.alt=bt.dataset.alt;
+    panel.setAttribute('data-caption',bt.dataset.cap); if(!panel.hidden&&cap) cap.textContent=bt.dataset.cap;
+  }); });
+})();
+
+/* Live public repositories from the GitHub API (cached for 30 min per visitor). */
+(function(){
+  var list=document.getElementById('gh-list'); if(!list) return;
+  var USER='Phyxilo', KEY='gh-repos-v1', TTL=30*60*1000, SKIP=[USER.toLowerCase(), (USER+'.github.io').toLowerCase()];
+  function esc(t){ var d=document.createElement('div'); d.textContent=t==null?'':String(t); return d.innerHTML; }
+  function render(repos){
+    repos=repos.filter(function(r){ return !r.fork && !r.archived && SKIP.indexOf(r.name.toLowerCase())<0; })
+               .sort(function(a,b){ return new Date(b.pushed_at)-new Date(a.pushed_at); }).slice(0,6);
+    if(!repos.length){ list.innerHTML='<li class="gh-status t-faint">no public repositories to show right now — see GitHub for activity.</li>'; return; }
+    list.innerHTML=repos.map(function(r){
+      var meta=[r.language?esc(r.language):null, r.stargazers_count?'★ '+r.stargazers_count:null].filter(Boolean).join(' · ');
+      return '<li><span class="gh-date">'+esc((r.pushed_at||'').slice(0,10))+'</span>'+
+             '<span><a class="gh-name" href="'+esc(r.html_url)+'">'+esc(r.name)+'</a>'+
+             (r.description?'<span class="gh-desc">'+esc(r.description)+'</span>':'')+'</span>'+
+             '<span class="gh-meta">'+meta+'</span></li>';
+    }).join('');
+  }
+  try{ var c=JSON.parse(sessionStorage.getItem(KEY)||'null'); if(c&&Date.now()-c.t<TTL){ render(c.d); return; } }catch(e){}
+  fetch('https://api.github.com/users/'+USER+'/repos?per_page=100&sort=pushed',{headers:{'Accept':'application/vnd.github+json'}})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(d){ try{ sessionStorage.setItem(KEY,JSON.stringify({t:Date.now(),d:d})); }catch(e){} render(d); })
+    .catch(function(){ list.innerHTML='<li class="gh-status t-faint">couldn\'t reach GitHub just now — browse the repositories directly.</li>'; });
+})();
+
+/* Public visit counter (needs "Allow adding visitor counts on your website" in GoatCounter settings). */
+(function(){
+  var el=document.getElementById('visits'); if(!el||!window.fetch) return;
+  fetch('https://phyxilo.goatcounter.com/counter/TOTAL.json')
+    .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+    .then(function(d){ if(d&&d.count){ el.textContent='visits: '+d.count; el.hidden=false; } })
+    .catch(function(){});
+})();
+/* Tabbed figures (DsTau and Gamma Kalkani): arrow keys move between tabs; the caption follows. */
+(function(){
+  [].slice.call(document.querySelectorAll('.viz')).forEach(function(viz){
+    var tabs=[].slice.call(viz.querySelectorAll('[role="tab"]')), cap=document.getElementById(viz.getAttribute('data-cap'));
+    function select(t,focus){
+      tabs.forEach(function(x){
+        var on=x===t, panel=document.getElementById(x.getAttribute('aria-controls'));
+        x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1; panel.hidden=!on;
+        if(on&&cap) cap.innerHTML=panel.getAttribute('data-caption');
+      });
+      if(focus) t.focus();
+      window.dispatchEvent(new Event('det3d-visibility'));
+    }
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){select(t);});
+      t.addEventListener('keydown',function(e){
+        var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d) return;
+        e.preventDefault(); select(tabs[(i+d+tabs.length)%tabs.length],true);
+      });
+    });
+  });
+})();
+
+/* Interactive 3D model of the P140 dual-gamma backscatter detector — WebGL with a depth buffer,
+   so hidden surfaces are removed per pixel (no painter's-order artefacts in the rings or the
+   cut-away). Geometry follows the P140 cross-section: every part is a solid of revolution around
+   the source axis, described by an (r, y) profile. One quadrant can be cut away.
+   Units: 1 ≈ 0.126 mm (BSD outer radius ≈ 95 mm from 48 × 12.5 mm SiPM pitch). No libraries. */
+(function(){
+  var cv=document.getElementById('det3d'), lab=document.getElementById('det3d-labels'); if(!cv) return;
+  var gl=cv.getContext('webgl',{antialias:true,premultipliedAlpha:false,alpha:true});
+  var btnX=document.getElementById('det3d-explode'), btnC=document.getElementById('det3d-cut');
+  if(!gl){                                          /* no WebGL: fall back to the Geant4 tab */
+    var t3=document.getElementById('tab-3d'), tr=document.getElementById('tab-ray');
+    if(t3&&tr){ t3.hidden=true; tr.click(); } return;
+  }
+  var lctx=lab.getContext('2d'), reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var TAU=Math.PI*2, cut=true, CUT0=0, CUT1=Math.PI/2;
+
+  /* ---------- geometry → triangle buffers ---------- */
+  var OP, TR;                                        /* opaque / transparent */
+  function newBuf(){ return {p:[],n:[],c:[],o:[],k:[]}; }
+  var EXPLODE={soil:-260,mine:-260,beam:0,beamU:0,lid:430,pcb:330,psdSipm:250,lyso:230,upcoll:0,wall:0,plate:0,src:0,locoll:-60,bsdIn:-150,bsd1:-150,bsd2:-260};
+  var KIND={beam:1,beamU:1,soil:2};
+  function hex(h){ return [parseInt(h.substr(1,2),16)/255,parseInt(h.substr(3,2),16)/255,parseInt(h.substr(5,2),16)/255]; }
+  function tri(part,a,b,c,col,alpha){
+    var B=(alpha<1)?TR:OP, ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2], vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
+    var nx=uy*vz-uz*vy, ny=uz*vx-ux*vz, nz=ux*vy-uy*vx, m=Math.hypot(nx,ny,nz); if(m<1e-9) return;
+    nx/=m; ny/=m; nz/=m; var rgb=hex(col), off=EXPLODE[part]||0, kind=KIND[part]||0;
+    [a,b,c].forEach(function(v){ B.p.push(v[0],v[1],v[2]); B.n.push(nx,ny,nz); B.c.push(rgb[0],rgb[1],rgb[2],alpha); B.o.push(off); B.k.push(kind); });
+  }
+  function quad(part,a,b,c,d,col,al){ tri(part,a,b,c,col,al); tri(part,a,c,d,col,al); }
+  function fan(part,pts,col,al){ var cx=0,cy=0,cz=0; pts.forEach(function(p){cx+=p[0];cy+=p[1];cz+=p[2];});
+    var C=[cx/pts.length,cy/pts.length,cz/pts.length]; for(var i=0;i<pts.length;i++) tri(part,C,pts[i],pts[(i+1)%pts.length],col,al); }
+  function P(r,y,t){ return [Math.cos(t)*r,y,Math.sin(t)*r]; }
+  function inCut(t){ if(!cut) return false; t=((t%TAU)+TAU)%TAU; return t>CUT0+1e-6&&t<CUT1-1e-6; }
+  function revolve(part,prof,n,col,al){
+    al=al==null?1:al;
+    var t0=cut?CUT1:0, t1=cut?CUT0+TAU:TAU, steps=Math.max(8,Math.round(n*(t1-t0)/TAU));
+    for(var s=0;s<steps;s++){ var ta=t0+(t1-t0)*s/steps, tb=t0+(t1-t0)*(s+1)/steps;
+      for(var i=0;i<prof.length;i++){ var A=prof[i],B=prof[(i+1)%prof.length]; if(A[0]===0&&B[0]===0) continue;
+        quad(part,P(A[0],A[1],ta),P(B[0],B[1],ta),P(B[0],B[1],tb),P(A[0],A[1],tb),col,al); } }
+    if(cut){ fan(part,prof.map(function(p){return P(p[0],p[1],CUT0);}),col,al); fan(part,prof.map(function(p){return P(p[0],p[1],CUT1);}),col,al); }
+  }
+  /* oriented box: centre, unit axes u (tangent), v (up), w (radial), half sizes */
+  function obox(part,c,u,v,w,hu,hv,hw,col){
+    function Q(su,sv,sw){ return [c[0]+u[0]*hu*su+v[0]*hv*sv+w[0]*hw*sw, c[1]+u[1]*hu*su+v[1]*hv*sv+w[1]*hw*sw, c[2]+u[2]*hu*su+v[2]*hv*sv+w[2]*hw*sw]; }
+    var f=[[[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],[[-1,-1,-1],[-1,1,-1],[1,1,-1],[1,-1,-1]],[[-1,1,-1],[-1,1,1],[1,1,1],[1,1,-1]],
+           [[-1,-1,-1],[1,-1,-1],[1,-1,1],[-1,-1,1]],[[1,-1,-1],[1,1,-1],[1,1,1],[1,-1,1]],[[-1,-1,-1],[-1,-1,1],[-1,1,1],[-1,1,-1]]];
+    f.forEach(function(q){ quad(part,Q.apply(null,q[0]),Q.apply(null,q[1]),Q.apply(null,q[2]),Q.apply(null,q[3]),col,1); });
+  }
+  var C={shield:'#8E949B',lyso:'#3FC1C9',pcb:'#D9C88E',bsd:'#5FA8D8',sipm:'#2B3036',win:'#6E7A86',src:'#E6B455',soil:'#8A6A4B',mine:'#B3473B'};
+  var PITCH=103;
+  function build(){
+    OP=newBuf(); TR=newBuf();
+    /* soil (translucent) and the buried mine */
+    (function(){ var x0=-950,x1=950,z0=-700,z1=700,y0=-900,y1=-503, Q=function(x,y,z){return [x,y,z];};
+      quad('soil',Q(x0,y1,z0),Q(x1,y1,z0),Q(x1,y1,z1),Q(x0,y1,z1),C.soil,0.28);
+      quad('soil',Q(x0,y0,z1),Q(x1,y0,z1),Q(x1,y1,z1),Q(x0,y1,z1),C.soil,0.22);
+      quad('soil',Q(x0,y0,z0),Q(x1,y0,z0),Q(x1,y1,z0),Q(x0,y1,z0),C.soil,0.22);
+      quad('soil',Q(x0,y0,z0),Q(x0,y0,z1),Q(x0,y1,z1),Q(x0,y1,z0),C.soil,0.22);
+      quad('soil',Q(x1,y0,z0),Q(x1,y0,z1),Q(x1,y1,z1),Q(x1,y1,z0),C.soil,0.22); })();
+    (function(){ var b=[],t=[]; for(var i=0;i<10;i++){ var r=i%2?90:210, th=i/10*TAU-Math.PI/2; b.push([Math.cos(th)*r,-735,Math.sin(th)*r]); t.push([Math.cos(th)*r,-675,Math.sin(th)*r]); }
+      for(var k=0;k<10;k++){ var j=(k+1)%10; quad('mine',b[k],b[j],t[j],t[k],C.mine,1); } fan('mine',t,C.mine,1); fan('mine',b,C.mine,1); })();
+    /* field of view into the soil (translucent) */
+    (function(){ var n=36, sl=0.83, A=[0,0,0];
+      for(var i=0;i<n;i++){ var ta=i/n*TAU, tb=(i+1)/n*TAU;
+        tri('beam',A,P(503*sl,-503,ta),P(503*sl,-503,tb),C.src,0.10);
+        quad('beamU',P(503*sl,-503,ta),P(503*sl,-503,tb),P(700*sl,-700,tb),P(700*sl,-700,ta),C.src,0.10); } })();
+    /* housing */
+    revolve('lid',[[0,390],[339,390],[339,468],[0,468]],64,C.shield);
+    revolve('wall',[[261,-10],[339,-10],[339,390],[261,390]],64,C.shield);
+    /* PSD: board, LYSO disk, 16 SiPMs on top and 16 on the bottom (rotated 90°) */
+    revolve('pcb',[[0,350],[261,350],[261,362],[0,362]],64,C.pcb);
+    revolve('lyso',[[0,275],[261,275],[261,344],[0,344]],64,C.lyso);
+    var top=[]; [-1.5,-0.5,0.5,1.5].forEach(function(x){[-1,0,1].forEach(function(z){top.push([x,z]);});});
+    [[-0.5,2],[0.5,2],[-0.5,-2],[0.5,-2]].forEach(function(p){top.push(p);});
+    var X=[1,0,0],Y=[0,1,0],Z=[0,0,1];
+    top.forEach(function(p){ var x=p[0]*PITCH,z=p[1]*PITCH; if(inCut(Math.atan2(z,x))) return; obox('psdSipm',[x,347,z],X,Y,Z,24,3,24,C.sipm); });
+    top.forEach(function(p){ var x=p[1]*PITCH,z=p[0]*PITCH; if(inCut(Math.atan2(z,x))) return; obox('lyso',[x,272,z],X,Y,Z,24,3,24,C.sipm); });
+    /* collimators, source plate, source */
+    revolve('upcoll',[[142,27],[261,27],[261,270]],64,C.shield);
+    revolve('plate',[[47,-10],[261,-10],[261,27],[47,27]],64,C.shield);
+    revolve('src',[[0,-10],[43,-10],[43,7],[0,7]],32,C.src);
+    revolve('locoll',[[10,-10],[225,-10],[225,-132],[108,-132]],64,C.shield);
+    /* BSD: two plastic rings, SiPM board on the inner edge, 48 SiPMs on the outer edge of each */
+    revolve('bsdIn',[[225,-10],[265,-10],[265,-250],[225,-250]],64,C.pcb);
+    revolve('bsd1',[[265,-10],[758,-10],[758,-130],[265,-130]],96,C.bsd);
+    revolve('bsd2',[[265,-134],[758,-134],[758,-250],[265,-250]],96,C.bsd);
+    for(var k=0;k<48;k++){ var t=(k+0.5)/48*TAU; if(inCut(t)) continue;
+      var w=[Math.cos(t),0,Math.sin(t)], u=[-Math.sin(t),0,Math.cos(t)];
+      [['bsd1',-70],['bsd2',-192]].forEach(function(L){
+        obox(L[0],[w[0]*762,L[1],w[2]*762],u,Y,w,24,24,4,C.sipm);                      /* package */
+        obox(L[0],[w[0]*766.5,L[1],w[2]*766.5],u,Y,w,18,18,0.8,C.win); });            /* sensitive window */
+    }
+    upload();
+  }
+
+  /* ---------- WebGL ---------- */
+  var VS='attribute vec3 aP;attribute vec3 aN;attribute vec4 aC;attribute float aO;attribute float aK;'+
+    'uniform vec4 uR;uniform float uE,uD,uF,uMid,uCy;uniform vec2 uS;varying vec4 vC;varying vec3 vN;'+
+    'vec3 rot(vec3 p){float x1=p.x*uR.x-p.z*uR.y;float z1=p.x*uR.y+p.z*uR.x;return vec3(x1,p.y*uR.z-z1*uR.w,p.y*uR.w+z1*uR.z);}'+
+    'void main(){vec3 p=aP;p.y+=aO*uE;vec3 v=rot(p);vN=rot(aN);float w=uD-v.z;'+
+    'float nx=(uF*v.x/w)/(uS.x*0.5);float ny=(uF*(v.y-uMid)/w+uS.y*(0.5-uCy))/(uS.y*0.5);'+
+    'float nz=(w-(uD-3200.0))/6400.0*2.0-1.0;gl_Position=vec4(nx*w,ny*w,nz*w,w);'+
+    'float a=aC.a;if(aK>0.5&&aK<1.5)a*=1.0-uE;if(aK>1.5)a*=1.0-0.4*uE;vC=vec4(aC.rgb,a);}';
+  var FS='precision mediump float;varying vec4 vC;varying vec3 vN;uniform vec3 uL;'+
+    'void main(){vec3 n=normalize(vN);if(n.z<0.0)n=-n;float lit=0.55+0.45*max(0.0,dot(n,uL));gl_FragColor=vec4(vC.rgb*lit,vC.a);}';
+  function sh(t,src){ var s=gl.createShader(t); gl.shaderSource(s,src); gl.compileShader(s); if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s); return s; }
+  var prog=gl.createProgram(); gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS)); gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS)); gl.linkProgram(prog); gl.useProgram(prog);
+  var A={p:gl.getAttribLocation(prog,'aP'),n:gl.getAttribLocation(prog,'aN'),c:gl.getAttribLocation(prog,'aC'),o:gl.getAttribLocation(prog,'aO'),k:gl.getAttribLocation(prog,'aK')};
+  var U={}; ['uR','uE','uD','uF','uMid','uCy','uS','uL'].forEach(function(n){ U[n]=gl.getUniformLocation(prog,n); });
+  var GB={};
+  function upload(){
+    [['op',OP],['tr',TR]].forEach(function(e){ var B=e[1], g=GB[e[0]]||(GB[e[0]]={});
+      ['p','n','c','o','k'].forEach(function(key){ g[key]=g[key]||gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,g[key]); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(B[key]),gl.STATIC_DRAW); });
+      g.count=B.p.length/3; });
+  }
+  function bind(g){ [['p',3],['n',3],['c',4],['o',1],['k',1]].forEach(function(e){ gl.bindBuffer(gl.ARRAY_BUFFER,g[e[0]]); gl.enableVertexAttribArray(A[e[0]]); gl.vertexAttribPointer(A[e[0]],e[1],gl.FLOAT,false,0,0); }); }
+
+  /* ---------- camera ---------- */
+  var yaw=0.62, pitch=0.42, ex=0, exTarget=0, W=0, H=0, dpr=1, auto=!reduce;
+  var L=(function(){var v=[0.35,0.85,0.45],m=Math.hypot(v[0],v[1],v[2]);return v.map(function(x){return x/m;});})();
+  function resize(){ var r=cv.getBoundingClientRect(); dpr=Math.min(window.devicePixelRatio||1,2); W=r.width; H=r.height;
+    cv.width=Math.round(W*dpr); cv.height=Math.round(H*dpr); lab.width=cv.width; lab.height=cv.height; }
+  function cam(){ var e=ex*ex*(3-2*ex), D=5200, midY=-180+e*150, span=1900+e*700, f=Math.min(W*1.05,H*1.3)*D/span; return {e:e,D:D,mid:midY,f:f}; }
+  function project(p,off,c){ var cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch);
+    var x=p[0],y=p[1]+off,z=p[2], x1=x*cy-z*sy, z1=x*sy+z*cy, y2=y*cp-z1*sp, z2=y*sp+z1*cp, w=c.D-z2;
+    return [W/2+c.f*x1/w, H*0.5-c.f*(y2-c.mid)/w]; }
+
+  var labels=[
+    {part:'lid',p:[300,430],t:'Shielding (W/Pb)'},{part:'pcb',p:[200,356],t:'PSD SiPM board'},
+    {part:'lyso',p:[200,310],t:'PSD · LYSO disk, 2×16 SiPMs'},{part:'upcoll',p:[230,150],t:'Upper collimator'},
+    {part:'src',p:[20,0],t:'²²Na source'},{part:'locoll',p:[170,-70],t:'Lower collimator'},
+    {part:'bsd1',p:[600,-70],t:'BSD₁ · plastic ring, 48 SiPMs'},{part:'bsd2',p:[600,-192],t:'BSD₂ · plastic ring, 48 SiPMs'},
+    {part:'mine',p:[150,-705],t:'Buried mine'}];
+
+  function draw(){
+    if(!W) resize(); var c=cam();
+    gl.viewport(0,0,cv.width,cv.height); gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    gl.uniform4f(U.uR,Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch));
+    gl.uniform1f(U.uE,c.e); gl.uniform1f(U.uD,c.D); gl.uniform1f(U.uF,c.f); gl.uniform1f(U.uMid,c.mid); gl.uniform1f(U.uCy,0.5);
+    gl.uniform2f(U.uS,W,H); gl.uniform3f(U.uL,L[0],L[1],L[2]);
+    gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.disable(gl.CULL_FACE);
+    gl.disable(gl.BLEND); gl.depthMask(true); bind(GB.op); gl.drawArrays(gl.TRIANGLES,0,GB.op.count);            /* solids */
+    gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
+    bind(GB.tr); gl.drawArrays(gl.TRIANGLES,0,GB.tr.count); gl.depthMask(true);                                    /* soil, beam */
+    /* labels in the exploded view */
+    lctx.setTransform(dpr,0,0,dpr,0,0); lctx.clearRect(0,0,W,H);
+    var la=Math.max(0,(c.e-0.55)/0.45); if(la<=0) return;
+    lctx.font=(W<480?'10px':'11px')+' "IBM Plex Mono", ui-monospace, Menlo, monospace'; lctx.textBaseline='middle';
+    var placed=labels.map(function(lb){ var q=project(P(lb.p[0],lb.p[1],cut?CUT1:Math.PI/2),(EXPLODE[lb.part]||0)*c.e,c); return {t:lb.t,x:q[0],y:q[1],ty:q[1]}; })
+      .sort(function(a,b){return a.y-b.y;});
+    var gap=W<480?14:17; for(var i=1;i<placed.length;i++) placed[i].ty=Math.max(placed[i].ty,placed[i-1].ty+gap);
+    placed.forEach(function(lb){ var tx=Math.min(W-8,Math.max(lb.x+18,W*0.66));
+      lctx.globalAlpha=la; lctx.strokeStyle='#16181D'; lctx.lineWidth=0.8;
+      lctx.beginPath(); lctx.moveTo(lb.x,lb.y); lctx.lineTo(tx-8,lb.ty); lctx.lineTo(tx,lb.ty); lctx.stroke();
+      lctx.fillStyle='#16181D'; lctx.beginPath(); lctx.arc(lb.x,lb.y,2.2,0,TAU); lctx.fill();
+      var tw=lctx.measureText(lb.t).width, x=Math.max(4,Math.min(W-tw-4,tx+4));
+      lctx.fillStyle='rgba(251,250,246,.9)'; lctx.fillRect(x-3,lb.ty-8,tw+6,16); lctx.fillStyle='#16181D'; lctx.fillText(lb.t,x,lb.ty); });
+    lctx.globalAlpha=1;
+  }
+
+  /* ---------- interaction & loop ---------- */
+  var visible=false, raf=null, last=0, drag=null;
+  function loop(t){ raf=null; var dt=last?Math.min(0.05,(t-last)/1000):0; last=t;
+    if(auto&&!drag) yaw+=dt*0.3;
+    if(ex!==exTarget){ var st=dt*1.6; ex=exTarget>ex?Math.min(exTarget,ex+st):Math.max(exTarget,ex-st); if(reduce) ex=exTarget; }
+    draw(); if(visible&&((auto&&!reduce)||ex!==exTarget||drag)) raf=requestAnimationFrame(loop); else last=0; }
+  function kick(){ if(!raf&&visible) raf=requestAnimationFrame(loop); }
+  cv.addEventListener('pointerdown',function(e){ drag={x:e.clientX,y:e.clientY,type:e.pointerType}; auto=false; cv.classList.add('dragging'); try{cv.setPointerCapture(e.pointerId);}catch(_){} kick(); });
+  cv.addEventListener('pointermove',function(e){ if(!drag) return; yaw+=(e.clientX-drag.x)*0.01;
+    if(drag.type!=='touch') pitch=Math.max(0.05,Math.min(1.25,pitch+(e.clientY-drag.y)*0.006)); drag.x=e.clientX; drag.y=e.clientY; draw(); });
+  function end(){ drag=null; cv.classList.remove('dragging'); }
+  cv.addEventListener('pointerup',end); cv.addEventListener('pointercancel',end);
+  if(btnX) btnX.addEventListener('click',function(){ exTarget=exTarget?0:1; btnX.setAttribute('aria-pressed',exTarget?'true':'false'); btnX.textContent=exTarget?'Assemble':'Explode'; cv.parentNode.classList.toggle('is-exploded',!!exTarget); kick(); });
+  if(btnC) btnC.addEventListener('click',function(){ cut=!cut; btnC.setAttribute('aria-pressed',cut?'true':'false'); build(); draw(); });
+  function checkVis(){ var r=cv.getBoundingClientRect(); visible=r.width>0&&r.bottom>0&&r.top<window.innerHeight; if(visible){ resize(); draw(); kick(); } }
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ visible=es[0].isIntersecting&&cv.offsetParent!==null; if(visible){ resize(); draw(); kick(); } }).observe(cv); }
+  else visible=true;
+  window.addEventListener('det3d-visibility',function(){ setTimeout(checkVis,0); });
+  window.addEventListener('resize',function(){ resize(); draw(); });
+  build(); resize(); draw();
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(draw);
+})();
+
 </script>
+<!-- Visitor stats: GoatCounter (privacy-friendly, no cookies). Account code: phyxilo -->
+<script data-goatcounter="https://phyxilo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
